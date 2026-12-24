@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:02:39.585216+08:00",
+  "generated_at": "2026-12-24T13:32:33.838970+08:00",
   "records": {
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcnNTdFhqZlFZdmM1dW1uVnEyUDVQLVNIWVNCc1VKamhwUElJWlVMWTBWbVBpeEZMU1ZlWFdZeWdLT3dYcTZjUlJXQkJ4d2hsdEFRc0JER0JyU0tT?oc=5": {
       "last_attempt_at": "2026-12-23T15:41:29.618006+08:00",
@@ -281,20 +281,36 @@
       "reason_code": "no_candidate",
       "status": "not_found",
       "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVRDduRThHTGVKd0FMX0lLZGk5ZWdkRENJejYtNkx2WHV3RG54X2ZZOWo2UFhQYzdkWDJ1eGR6cm1hWDRDVUhheG1NTUM?oc=5": {
+      "last_attempt_at": "2026-12-24T13:32:28.810252+08:00",
+      "checked_at": "2026-12-24T13:32:33.176905+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1EWG5OYlFoR3ZmbjZGM3FTZEVPdnBYbE04S09IeXJROUlla3Z6bU1qZGI0eW1rbnFDbGVMU2tYZy0yTkJxcmdkbExrZTI?oc=5": {
+      "last_attempt_at": "2026-12-24T13:32:33.176937+08:00",
+      "checked_at": "2026-12-24T13:32:33.838879+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
     }
   },
   "stats": {
     "deferred": 0,
-    "indexed": 109,
+    "indexed": 111,
     "existing_direct": 20,
     "eligible": 42,
-    "unsupported": 47,
-    "attempted": 4,
+    "unsupported": 49,
+    "attempted": 2,
     "new_verified": 0,
-    "not_found": 3,
+    "not_found": 2,
     "ambiguous": 0,
-    "unavailable": 1,
+    "unavailable": 0,
     "verified": 0,
-    "status": "partial"
+    "status": "completed"
   }
 }

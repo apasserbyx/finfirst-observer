@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "trigger": "push",
-  "kind": "push",
+  "kind": "external_backup",
   "cron": null,
-  "request_source": null,
-  "slot_beijing": "2026-12-24T07:00:00+08:00",
-  "scan_started_at": "2026-12-24T11:02:10.393402+08:00",
-  "data_ready_at": "2026-12-24T11:02:48+08:00",
+  "request_source": "dot_watchdog",
+  "slot_beijing": "2026-12-24T12:00:00+08:00",
+  "scan_started_at": "2026-12-24T13:32:03.548017+08:00",
+  "data_ready_at": "2026-12-24T13:32:34+08:00",
   "status": "partial",
-  "sources_succeeded": 64,
+  "sources_succeeded": 61,
   "sources_attempted": 82,
   "new_matches": 2,
-  "run_url": "https://github.com/apasserbyx/finfirst-observer/actions/runs/51496696727"
+  "run_url": "https://github.com/apasserbyx/finfirst-observer/actions/runs/51518460178"
 }
