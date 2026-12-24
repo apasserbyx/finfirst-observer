@@ -1,0 +1,49 @@
+name: Publish FinFirst reader site
+on:
+  push:
+    branches: [main]
+    paths: ['finfirst/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+concurrency:
+  group: finfirst-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Check case index and report archive
+        run: |
+          python3 _finfirst/validate_events.py finfirst/feed.json
+          python3 _finfirst/verify_details.py finfirst/details.json finfirst/feed.json
+          python3 _finfirst/verify_coverage.py
+          python3 _finfirst/verify_reports.py finfirst/reports finfirst/feed.json
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload only the reader site's public files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./finfirst
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the validated artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

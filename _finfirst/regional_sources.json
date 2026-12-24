@@ -1,0 +1,41 @@
+[
+  {
+    "name": "威海新闻网",
+    "category": "财经媒体",
+    "domains": ["whnews.cn"],
+    "exact_hosts": ["www.whnews.cn"],
+    "article_paths": {"www.whnews.cn": ["/news/node/20[0-9]{2}-[0-9]{2}/[0-9]{2}/content_[0-9]+\\.htm","/2013news/20[0-9]{2}-[0-9]{2}/[0-9]{2}/content_[0-9]+\\.htm"]},
+    "indexes": ["https://www.whnews.cn/news/node_13444.htm","https://www.whnews.cn/2013news/node_26347.htm"],
+    "evidence": "威海市新闻传媒中心官网公开威海要闻与解读栏目，网页含真实标题及日期；运行仍需 robots 和正文验证。"
+  },
+  {
+    "name": "中国宁波网",
+    "category": "财经媒体",
+    "domains": ["cnnb.com.cn"],
+    "exact_hosts": ["nbnews.cnnb.com.cn","news.cnnb.com.cn","www.cnnb.com.cn"],
+    "article_paths": {
+      "news.cnnb.com.cn": ["/system/20[0-9]{2}/[0-9]{2}/[0-9]{2}/[0-9]+\\.shtml"],
+      "www.cnnb.com.cn": ["/yongpai/static_pages/news/20[0-9]{2}/[0-9]{2}/[0-9]{2}/[a-fA-F0-9]{24}\\.html"]
+    },
+    "indexes": ["https://nbnews.cnnb.com.cn/sz/","https://nbnews.cnnb.com.cn/"],
+    "evidence": "中国宁波网自有时政经济和宁波新闻栏目，真实同站正文分布于 news.cnnb.com.cn 与 www.cnnb.com.cn；运行仍需 robots 和正文验证。"
+  },
+  {
+    "name": "大武夷新闻网",
+    "category": "财经媒体",
+    "domains": ["greatwuyi.com"],
+    "exact_hosts": ["www.greatwuyi.com"],
+    "article_paths": {"www.greatwuyi.com": ["/bdxw/content/20[0-9]{4}/[0-9]{2}/c[0-9]+\\.html","/info/content/20[0-9]{4}/[0-9]{2}/c[0-9]+\\.html"]},
+    "indexes": ["https://www.greatwuyi.com/bdxw/mbms.htm","https://www.greatwuyi.com/"],
+    "evidence": "南平官方新闻门户自有闽北资讯栏目真实标题与日期，正文在同域；运行仍需 robots 和正文验证。"
+  },
+  {
+    "name": "粤港澳都市网",
+    "category": "财经媒体",
+    "domains": ["ygacity.com"],
+    "exact_hosts": ["www.ygacity.com"],
+    "article_paths": {"www.ygacity.com": ["/news/20[0-9]{6}/[0-9]+\\.html"]},
+    "indexes": ["https://www.ygacity.com/news/","https://www.ygacity.com/"],
+    "evidence": "网站自有湾区要闻栏目及首页，真实发布页路径和日期可见；不表示报道事实已独立核验。运行仍需 robots 和正文验证。"
+  }
+]

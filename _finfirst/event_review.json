@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-23",
+  "notes": "仅匹配已核具体URL；源角色及采编来源不等于独立证实全国首创。issued_date与published_at分别记录，unknown为null。仅关联不合并跨粒度与阶段。",
+  "groups": [
+    {
+      "id": "ev-20261222-jinan-kexing-credit",
+      "title": "科兴制药央地协同增信科创债案例",
+      "entity": "科兴制药",
+      "scope": "央行科技创新与民营企业债券风险分担工具下的民营科技型企业科创债；济南央地协同全额担保",
+      "event_date": "2026-12-22",
+      "kind": "case",
+      "event_date_basis": "公开发布会日期，不是发行日",
+      "sources": [
+        {
+          "title": "济南市债券市场“科技板”工作开展情况新闻发布会图文实录",
+          "url": "https://www.jnjrb.gov.cn/col/col92086/art/2026/art_bcd315f0c8041784b956294da0c6a72e.html",
+          "published_at": "2026-12-22",
+          "source": "济南市委金融办",
+          "role": "official_origin",
+          "evidence": "发布会实录；科兴制药总裁介绍3.6亿元5年期债券及央地协同担保，本页同时覆盖其他企业。"
+        },
+        {
+          "title": "济南债券“科技板”建设成效凸显 科创债募资超700亿元领跑全省",
+          "url": "https://www.cs.com.cn/xwzx/01/2026/12/22/detail_2026122210061192.html",
+          "published_at": "2026-12-22",
+          "source": "中国证券报·中证网",
+          "role": "publisher",
+          "evidence": "19:39 记者报道同日政府发布会，第19行点名科兴制药使用央地协同担保；此全文另含多企业信息，仅本组的科兴发行事实为证据。"
+        }
+      ],
+      "match_urls": [
+        "https://www.jnjrb.gov.cn/col/col92086/art/2026/art_bcd315f0c8041784b956294da0c6a72e.html"
+      ],
+      "review_note": "两独立发布方，均限科兴债券事实；媒体报道同发布会，不构成独立第三方认证首创。"
+    },
+    {
+      "id": "ev-20261221-broker-fx-apply",
+      "title": "广发、兴业、国信证券拟申请结售汇试点",
+      "entity": "广发证券、兴业证券、国信证券",
+      "scope": "三家公司同期申请行为，尚未获批；不是任何一家未来获批",
+      "event_date": "2026-12-21",
+      "kind": "case",
+      "event_date_basis": "本组已核最早报道日期",
+      "sources": [
+        {
+          "title": "多家券商拟申请结售汇业务试点资格 跨境业务版图更趋完善",
+          "url": "https://www.jjckb.cn/20261221/91ae7e934d36448790af1c80c5117369/c.html",
+          "published_at": "2026-12-21",
+          "source": "经济参考网",
+          "role": "publisher",
+          "evidence": "记者报道广发、兴业、国信拟申请，均未正式获批；同一组企业的公告。"
+        },
+        {
+          "title": "完善跨境业务版图，广发、国信等券商申请结售汇试点资格",
+          "url": "https://finance.eastmoney.com/a/202612223961372096.html",
+          "published_at": "2026-12-22",
+          "source": "东方财富转载南方都市报",
+          "role": "repost",
+          "evidence": "18:42，来源南方都市报；独立于经济参考网的原始采编方，报道同一三家公司的拟申请事件；转载非独立第三来源。",
+          "origin_publisher": "南方都市报"
+        }
+      ],
+      "match_urls": [
+        "https://finance.eastmoney.com/a/202612223961372096.html"
+      ],
+      "review_note": "两个不同媒体采编方，源自同批公告，东方财富为南都转载。"
+    },
+    {
+      "id": "ev-202612-jilin-propertytrust",
+      "title": "长春不动产信托财产登记试点",
+      "entity": "吉林省五部门、长春市",
+      "scope": "东北地区首个登记制度试点；不等于具体信托业务落地",
+      "event_date": "2026-12-11",
+      "kind": "policy",
+      "event_date_basis": "官方介绍日期，具体发文日未见",
+      "sources": [
+        {
+          "title": "东北地区首个不动产信托财产登记试点落地长春",
+          "url": "https://jr.jl.gov.cn/jrzx/sbdt/202612/t20261211_3694456.html",
+          "published_at": "2026-12-11",
+          "source": "吉林省委金融办",
+          "role": "official_origin",
+          "evidence": "18:16页面，五部门联合印发通知、长春试行一年；具体签发日未明确。"
+        },
+        {
+          "title": "东北首个不动产信托财产登记试点落地长春",
+          "url": "https://www.jjckb.cn/20261215/be5ecafde05b4069924933de46cba891/c.html",
+          "published_at": "2026-12-15",
+          "source": "经济参考网",
+          "role": "publisher",
+          "evidence": "记者署名报道同一五部门试点；文中全国地区总数口径与其他统计叙述存在歧义，不以此组另行核实全国排序。"
+        }
+      ],
+      "match_urls": [
+        "https://jr.jl.gov.cn/jrzx/sbdt/202612/t20261211_3694456.html"
+      ],
+      "review_note": "官方与经济参考报记者分别发布；仅本地试点制度事实相同，不推演全国排序。"
+    },
+    {
+      "id": "ev-20261217-jiaozhou-green-inclusion",
+      "title": "胶州入选国家绿色消费试点",
+      "entity": "青岛市胶州市",
+      "scope": "2026年商务部试点名单中的胶州地方入选事件",
+      "event_date": "2026-12-17",
+      "kind": "case",
+      "event_date_basis": "官方正式名单公开日期，地方报道12/18和12/21",
+      "sources": [
+        {
+          "title": "聚焦绿色产品供给与消费激励探索！青岛胶州入选国家绿色消费试点单位",
+          "url": "https://www.qingdaonews.com/app/content/2026-12/18/content_23772970.htm",
+          "published_at": "2026-12-18",
+          "source": "青岛日报社·观海新闻",
+          "role": "publisher",
+          "evidence": "22:26原稿，胶州入选、两年建设期。"
+        },
+        {
+          "title": "胶州入选全国首批绿色消费试点 聚焦消费等重点环节",
+          "url": "https://m.qdxin.com.cn/detail/399869.html",
+          "published_at": "2026-12-21",
+          "source": "信网转载青岛日报",
+          "role": "repost",
+          "evidence": "07:03发布，明确署名青岛日报同一记者、来源青岛日报；后续报道同一地方入选，并详述计划，不算独立来源。",
+          "origin_publisher": "青岛日报社"
+        }
+      ],
+      "match_urls": [
+        "https://www.qingdaonews.com/app/content/2026-12/18/content_23772970.htm"
+      ],
+      "review_note": "两页面同青岛日报采编线索，不计两独立来源；不得与将乐和全国名单合并。"
+    },
+    {
+      "id": "ev-20261209-ndrc-1801",
+      "title": "数据赋能服务业扩能提质行动通知",
+      "entity": "国家发展改革委、国家数据局",
+      "scope": "发改数据〔2026〕1801号同一文件",
+      "event_date": "2026-12-09",
+      "kind": "policy",
+      "event_date_basis": "文件制发日；网上正式发布12/23",
+      "sources": [
+        {
+          "title": "关于开展数据赋能服务业扩能提质行动的通知（发改数据〔2026〕1801号）",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html",
+          "published_at": "2026-12-23",
+          "source": "国家发展改革委、国家数据局",
+          "role": "official_origin",
+          "evidence": "页面发布时间12月23日，文末落款12月9日，包含供应链金融创新等政策部署。",
+          "document_date": "2026-12-09"
+        },
+        {
+          "title": "关于开展数据赋能服务业扩能提质行动的通知（发改数据〔2026〕1801号）",
+          "url": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20691",
+          "published_at": null,
+          "source": "国家发展改革委政府信息公开",
+          "role": "official_origin",
+          "evidence": "索引号000013039-2026-00094，明确制发日期12月9日，页面未提供发布日期；与公开通知的文件编号及正文一致，不推断发布日期。",
+          "document_date": "2026-12-09",
+          "origin_publisher": "国家发展改革委、国家数据局"
+        }
+      ],
+      "match_urls": [
+        "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html"
+      ],
+      "review_note": "同机构同编号的两个官方入口，不能算两份政策或独立来源；第二入口网页发布日期未见。"
+    }
+  ],
+  "relations": [
+    {
+      "from": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html",
+      "to": "ev-20261217-jiaozhou-green-inclusion",
+      "relation": "policy_context",
+      "reason": "全国36单位名单包含胶州；全国名单与地方入选事件应关联，不合并。"
+    },
+    {
+      "from": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html",
+      "to": "https://fjnews.fjsen.com/wap/2026-12/22/content_32303145.htm",
+      "relation": "policy_context",
+      "reason": "同份全国名单包含三明将乐；地方与全国粒度不同。"
+    },
+    {
+      "from": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_1e648915d0d14724880a0b19579d077e.html",
+      "to": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html",
+      "relation": "stage_progression",
+      "reason": "拟入选公示到正式名单：同一政策项目的不同阶段。"
+    },
+    {
+      "from": "https://jrj.sh.gov.cn/ZXYW178/20261217/6b057f3b3afa4ee6901f52e1b151073c.html",
+      "to": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxu2594405.shtml",
+      "relation": "policy_context",
+      "reason": "上海政策文件覆盖两个试点情形；报道的工行委托代理首单与中行国际分拨首单不同主体/业务，不可合并。"
+    },
+    {
+      "from": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261211_4983343.html",
+      "to": "https://www.yicai.com/brief/103502625.html",
+      "relation": "policy_context",
+      "reason": "北京整体车险试点与问界后续单企公告相关，不合并。"
+    },
+    {
+      "from": "ev-20261217-jiaozhou-green-inclusion",
+      "to": "https://fjnews.fjsen.com/wap/2026-12/22/content_32303145.htm",
+      "relation": "shared_policy",
+      "reason": "胶州市与三明市将乐县分别列入商务部同一正式试点名单，是同一试点体系下不同地区的地方入选事件，绝不能合并。"
+    }
+  ],
+  "context_sources": [
+    {
+      "id": "ctx-mofcom-green-final-20261217",
+      "title": "商务部办公厅关于公布绿色消费试点单位名单的通知",
+      "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html",
+      "published_at": "2026-12-17",
+      "document_date": "2026-12-14",
+      "source": "商务部流通发展司",
+      "role": "official_origin",
+      "evidence": "官方政策原文；网页注明原创、12月17日10:17发布，正文落款12月14日，正式名单36个单位，明确列胶州市（第21位）、三明市将乐县（第17位）；文件引用商办流通函〔2026〕368号作为前序工作通知，不将其当成本文件文号。",
+      "context_only": true,
+      "row": [
+        "经济",
+        "政策出处·正式名单",
+        "2026-12-17",
+        "商务部办公厅关于公布绿色消费试点单位名单的通知",
+        "正式名单确定36个绿色消费试点单位，每个单位的建设周期两年，并要求完善试点实施方案；胶州和将乐分别列入名单。",
+        "按正式名单核对地方归属；入选并不代表具体实施成果。",
+        "商务部流通发展司",
+        "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html"
+      ],
+      "quality": {
+        "link_status": "direct_verified",
+        "summary_status": "source_excerpt",
+        "checked_at": "2026-12-23",
+        "source_category": "中央机构",
+        "record_type": "policy",
+        "publication_date": "2026-12-17",
+        "document_date": "2026-12-14",
+        "summary_style": "paraphrase",
+        "provenance": "public_article_web_review",
+        "evidence": "官方政策原文；网页注明原创、12月17日10:17发布，正文落款12月14日，正式名单36个单位，明确列胶州市（第21位）、三明市将乐县（第17位）；文件引用商办流通函〔2026〕368号作为前序工作通知，不将其当成本文件文号。"
+      }
+    },
+    {
+      "id": "ctx-mofcom-green-proposed-20261127",
+      "title": "关于绿色消费试点评审结果的公示",
+      "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_1e648915d0d14724880a0b19579d077e.html",
+      "published_at": "2026-11-27",
+      "document_date": null,
+      "source": "商务部流通发展司",
+      "role": "official_origin",
+      "evidence": "官方拟入选公示；网页2026年11月27日14:55，公示至12月4日；依商办流通函〔2026〕368号开展评审，此号为前序通知，不是公示文号。正式名单另有独立通知。",
+      "context_only": true,
+      "row": [
+        "经济",
+        "政策出处·拟入选公示",
+        "2026-11-27",
+        "关于绿色消费试点评审结果的公示",
+        "商务部在组织专家评审后公示拟入选试点单位名单，并安排11月27日至12月4日公示期。",
+        "属于评审拟入选阶段，不与12月17日正式公布事件合并。",
+        "商务部流通发展司",
+        "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_1e648915d0d14724880a0b19579d077e.html"
+      ],
+      "quality": {
+        "link_status": "direct_verified",
+        "summary_status": "source_excerpt",
+        "checked_at": "2026-12-23",
+        "source_category": "中央机构",
+        "record_type": "policy",
+        "publication_date": "2026-11-27",
+        "document_date": null,
+        "summary_style": "paraphrase",
+        "provenance": "public_article_web_review",
+        "evidence": "官方拟入选公示；网页2026年11月27日14:55，公示至12月4日；依商办流通函〔2026〕368号开展评审，此号为前序通知，不是公示文号。正式名单另有独立通知。"
+      }
+    }
+  ]
+}

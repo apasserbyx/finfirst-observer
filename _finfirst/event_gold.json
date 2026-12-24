@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "description": "训练/回归对照，真实pair均来自已实际打开的正文；包含现实中不同粒度的关联负例。合成测试不得展示为真实数据。",
+  "pairs": [
+    {
+      "left": {
+        "title": "济南市债券市场“科技板”工作开展情况新闻发布会图文实录",
+        "url": "https://www.jnjrb.gov.cn/col/col92086/art/2026/art_bcd315f0c8041784b956294da0c6a72e.html",
+        "date": "2026-12-22",
+        "source": "济南市委金融办"
+      },
+      "right": {
+        "title": "济南债券“科技板”建设成效凸显 科创债募资超700亿元领跑全省",
+        "url": "https://www.cs.com.cn/xwzx/01/2026/12/22/detail_2026122210061192.html",
+        "date": "2026-12-22",
+        "source": "中国证券报·中证网"
+      },
+      "label": "same",
+      "kind": "real",
+      "reason": "同一场12/22发布会中的科兴同一发行案例。"
+    },
+    {
+      "left": {
+        "title": "多家券商拟申请结售汇业务试点资格 跨境业务版图更趋完善",
+        "url": "https://www.jjckb.cn/20261221/91ae7e934d36448790af1c80c5117369/c.html",
+        "date": "2026-12-21",
+        "source": "经济参考网"
+      },
+      "right": {
+        "title": "完善跨境业务版图，广发、国信等券商申请结售汇试点资格",
+        "url": "https://finance.eastmoney.com/a/202612223961372096.html",
+        "date": "2026-12-22",
+        "source": "东方财富转载南方都市报"
+      },
+      "label": "same",
+      "kind": "real",
+      "reason": "同三家证券公司同期拟申请公告。"
+    },
+    {
+      "left": {
+        "title": "东北地区首个不动产信托财产登记试点落地长春",
+        "url": "https://jr.jl.gov.cn/jrzx/sbdt/202612/t20261211_3694456.html",
+        "date": "2026-12-11",
+        "source": "吉林省委金融办"
+      },
+      "right": {
+        "title": "东北首个不动产信托财产登记试点落地长春",
+        "url": "https://www.jjckb.cn/20261215/be5ecafde05b4069924933de46cba891/c.html",
+        "date": "2026-12-15",
+        "source": "经济参考网"
+      },
+      "label": "same",
+      "kind": "real",
+      "reason": "同五部门长春不动产信托通知。"
+    },
+    {
+      "left": {
+        "title": "聚焦绿色产品供给与消费激励探索！青岛胶州入选国家绿色消费试点单位",
+        "url": "https://www.qingdaonews.com/app/content/2026-12/18/content_23772970.htm",
+        "date": "2026-12-18",
+        "source": "青岛日报社·观海新闻"
+      },
+      "right": {
+        "title": "胶州入选全国首批绿色消费试点 聚焦消费等重点环节",
+        "url": "https://m.qdxin.com.cn/detail/399869.html",
+        "date": "2026-12-21",
+        "source": "信网转载青岛日报"
+      },
+      "label": "same",
+      "kind": "real",
+      "reason": "胶州同名单入选，同记者/后续同来源转载。"
+    },
+    {
+      "left": {
+        "title": "关于开展数据赋能服务业扩能提质行动的通知（发改数据〔2026〕1801号）",
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html",
+        "date": "2026-12-23",
+        "source": "国家发展改革委、国家数据局"
+      },
+      "right": {
+        "title": "关于开展数据赋能服务业扩能提质行动的通知（发改数据〔2026〕1801号）",
+        "url": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20691",
+        "date": null,
+        "source": "国家发展改革委政府信息公开"
+      },
+      "label": "same",
+      "kind": "real",
+      "reason": "同发改数据〔2026〕1801号文件，制发日期与网页发布时间不同。"
+    },
+    {
+      "left": {
+        "title": "聚焦绿色产品供给与消费激励探索！青岛胶州入选国家绿色消费试点单位",
+        "url": "https://www.qingdaonews.com/app/content/2026-12/18/content_23772970.htm",
+        "date": "2026-12-18",
+        "source": "青岛日报社·观海新闻"
+      },
+      "right": {
+        "title": "福建三明将乐县入选绿色消费试点",
+        "url": "https://fjnews.fjsen.com/wap/2026-12/22/content_32303145.htm",
+        "date": "2026-12-22",
+        "source": "东南网"
+      },
+      "label": "different",
+      "kind": "real",
+      "reason": "胶州与将乐不同地区，同全国名单不等于同一地方事件。",
+      "relation": "shared_policy"
+    },
+    {
+      "left": {
+        "title": "胶州入选全国首批绿色消费试点 聚焦消费等重点环节",
+        "url": "https://m.qdxin.com.cn/detail/399869.html",
+        "date": "2026-12-21",
+        "source": "信网转载青岛日报"
+      },
+      "right": {
+        "title": "福建三明将乐县入选绿色消费试点",
+        "url": "https://fjnews.fjsen.com/wap/2026-12/22/content_32303145.htm",
+        "date": "2026-12-22",
+        "source": "东南网"
+      },
+      "label": "different",
+      "kind": "real",
+      "reason": "同一试点下两地分别入选。",
+      "relation": "shared_policy"
+    },
+    {
+      "left": {
+        "title": "商务部办公厅关于公布绿色消费试点单位名单的通知",
+        "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html",
+        "date": "2026-12-17",
+        "source": "商务部流通发展司"
+      },
+      "right": {
+        "title": "聚焦绿色产品供给与消费激励探索！青岛胶州入选国家绿色消费试点单位",
+        "url": "https://www.qingdaonews.com/app/content/2026-12/18/content_23772970.htm",
+        "date": "2026-12-18",
+        "source": "青岛日报社·观海新闻"
+      },
+      "label": "different",
+      "kind": "real",
+      "reason": "全国名单与胶州地方入选不同粒度。",
+      "relation": "policy_context"
+    },
+    {
+      "left": {
+        "title": "商务部办公厅关于公布绿色消费试点单位名单的通知",
+        "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html",
+        "date": "2026-12-17",
+        "source": "商务部流通发展司"
+      },
+      "right": {
+        "title": "福建三明将乐县入选绿色消费试点",
+        "url": "https://fjnews.fjsen.com/wap/2026-12/22/content_32303145.htm",
+        "date": "2026-12-22",
+        "source": "东南网"
+      },
+      "label": "different",
+      "kind": "real",
+      "reason": "全国政策与将乐地方入选不合并。",
+      "relation": "policy_context"
+    },
+    {
+      "left": {
+        "title": "关于绿色消费试点评审结果的公示",
+        "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_1e648915d0d14724880a0b19579d077e.html",
+        "date": "2026-11-27",
+        "source": "商务部流通发展司"
+      },
+      "right": {
+        "title": "商务部办公厅关于公布绿色消费试点单位名单的通知",
+        "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html",
+        "date": "2026-12-17",
+        "source": "商务部流通发展司"
+      },
+      "label": "different",
+      "kind": "real",
+      "reason": "拟入选公示与正式名单不同政策阶段。",
+      "relation": "stage_progression"
+    },
+    {
+      "left": {
+        "title": "国家外汇管理局上海市分局支持更加灵活的贸易外汇结算 助力上海国际贸易中心建设",
+        "url": "https://jrj.sh.gov.cn/ZXYW178/20261217/6b057f3b3afa4ee6901f52e1b151073c.html",
+        "date": "2026-12-17",
+        "source": "上海市委金融办·转人民银行上海总部"
+      },
+      "right": {
+        "title": "中国银行上海市分行成功办理国际分拨保税转卖外汇资金结算试点首单业务",
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxu2594405.shtml",
+        "date": "2026-12-22",
+        "source": "新浪财经转载澎湃新闻"
+      },
+      "label": "different",
+      "kind": "real",
+      "reason": "工行委托代理首单和中行保税转卖首单不同业务。",
+      "relation": "policy_context"
+    },
+    {
+      "left": {
+        "title": "首批纳入8家车企 涵盖L2至L4级车辆 本市率先试点智能网联新能源专属车险",
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261211_4983343.html",
+        "date": "2026-12-11",
+        "source": "北京市政府门户转载北京日报"
+      },
+      "right": {
+        "title": "问界成为北京首批智能网联汽车保险试点车企",
+        "url": "https://www.yicai.com/brief/103502625.html",
+        "date": "2026-12-23",
+        "source": "第一财经据问界官微"
+      },
+      "label": "different",
+      "kind": "real",
+      "reason": "整体北京车险试点与问界公司单独公告不同。",
+      "relation": "policy_context"
+    },
+    {
+      "left": {
+        "title": "济南市债券市场“科技板”工作开展情况新闻发布会图文实录",
+        "url": "https://www.jnjrb.gov.cn/col/col92086/art/2026/art_bcd315f0c8041784b956294da0c6a72e.html",
+        "date": "2026-12-22",
+        "source": "济南市委金融办"
+      },
+      "right": {
+        "title": "多家券商拟申请结售汇业务试点资格 跨境业务版图更趋完善",
+        "url": "https://www.jjckb.cn/20261221/91ae7e934d36448790af1c80c5117369/c.html",
+        "date": "2026-12-21",
+        "source": "经济参考网"
+      },
+      "label": "different",
+      "kind": "real",
+      "reason": "科创债发行与券商结售汇拟申请不同机制。"
+    },
+    {
+      "left": {
+        "title": "东北地区首个不动产信托财产登记试点落地长春",
+        "url": "https://jr.jl.gov.cn/jrzx/sbdt/202612/t20261211_3694456.html",
+        "date": "2026-12-11",
+        "source": "吉林省委金融办"
+      },
+      "right": {
+        "title": "问界成为北京首批智能网联汽车保险试点车企",
+        "url": "https://www.yicai.com/brief/103502625.html",
+        "date": "2026-12-23",
+        "source": "第一财经据问界官微"
+      },
+      "label": "different",
+      "kind": "real",
+      "reason": "长春信托登记与北京智驾险不同地区与制度。"
+    },
+    {
+      "left": {
+        "title": "关于开展数据赋能服务业扩能提质行动的通知（发改数据〔2026〕1801号）",
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html",
+        "date": "2026-12-23",
+        "source": "国家发展改革委、国家数据局"
+      },
+      "right": {
+        "title": "商务部办公厅关于公布绿色消费试点单位名单的通知",
+        "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html",
+        "date": "2026-12-17",
+        "source": "商务部流通发展司"
+      },
+      "label": "different",
+      "kind": "real",
+      "reason": "发改委数据赋能与商务部绿色消费为不同具体政策。"
+    },
+    {
+      "left": {
+        "title": "多家券商拟申请结售汇业务试点资格 跨境业务版图更趋完善",
+        "url": "https://www.jjckb.cn/20261221/91ae7e934d36448790af1c80c5117369/c.html",
+        "date": "2026-12-21",
+        "source": "经济参考网"
+      },
+      "right": {
+        "title": "广发、兴业、国信证券正式获批结售汇业务试点",
+        "url": "https://example.invalid/finfirst-test/fx-approved",
+        "date": "2026-12-23",
+        "source": "合成测试样例"
+      },
+      "label": "different",
+      "kind": "synthetic",
+      "reason": "合成正式获批与真实拟申请为不同事件。",
+      "relation": "stage_progression"
+    },
+    {
+      "left": {
+        "title": "完善跨境业务版图，广发、国信等券商申请结售汇试点资格",
+        "url": "https://finance.eastmoney.com/a/202612223961372096.html",
+        "date": "2026-12-22",
+        "source": "东方财富转载南方都市报"
+      },
+      "right": {
+        "title": "仅广发证券拟申请结售汇资格",
+        "url": "https://example.invalid/finfirst-test/fx-one",
+        "date": "2026-12-22",
+        "source": "合成测试样例"
+      },
+      "label": "different",
+      "kind": "synthetic",
+      "reason": "单主体范围与三家汇总范围不同，未提供同事件事实核对。"
+    },
+    {
+      "left": {
+        "title": "聚焦绿色产品供给与消费激励探索！青岛胶州入选国家绿色消费试点单位",
+        "url": "https://www.qingdaonews.com/app/content/2026-12/18/content_23772970.htm",
+        "date": "2026-12-18",
+        "source": "青岛日报社·观海新闻"
+      },
+      "right": {
+        "title": "胶州入选2027年绿色消费试点",
+        "url": "https://example.invalid/finfirst-test/green-other-year",
+        "date": "2027-12-18",
+        "source": "合成测试样例"
+      },
+      "label": "different",
+      "kind": "synthetic",
+      "reason": "年度不同。"
+    },
+    {
+      "left": {
+        "title": "东北地区首个不动产信托财产登记试点落地长春",
+        "url": "https://jr.jl.gov.cn/jrzx/sbdt/202612/t20261211_3694456.html",
+        "date": "2026-12-11",
+        "source": "吉林省委金融办"
+      },
+      "right": {
+        "title": "吉林市开展不动产信托财产登记试点",
+        "url": "https://example.invalid/finfirst-test/trust-other-city",
+        "date": "2026-12-11",
+        "source": "合成测试样例"
+      },
+      "label": "different",
+      "kind": "synthetic",
+      "reason": "吉林市与长春市不同。"
+    },
+    {
+      "left": {
+        "title": "东北地区首个不动产信托财产登记试点落地长春",
+        "url": "https://jr.jl.gov.cn/jrzx/sbdt/202612/t20261211_3694456.html",
+        "date": "2026-12-11",
+        "source": "吉林省委金融办"
+      },
+      "right": {
+        "title": "长春不动产信托财产登记试点首笔登记业务办结",
+        "url": "https://example.invalid/finfirst-test/trust-business",
+        "date": "2026-12-12",
+        "source": "合成测试样例"
+      },
+      "label": "different",
+      "kind": "synthetic",
+      "reason": "制度设立与业务办结为不同阶段。",
+      "relation": "policy_context"
+    },
+    {
+      "left": {
+        "title": "济南市债券市场“科技板”工作开展情况新闻发布会图文实录",
+        "url": "https://www.jnjrb.gov.cn/col/col92086/art/2026/art_bcd315f0c8041784b956294da0c6a72e.html",
+        "date": "2026-12-22",
+        "source": "济南市委金融办"
+      },
+      "right": {
+        "title": "科兴制药发行第二期央地协同增信科创债",
+        "url": "https://example.invalid/finfirst-test/kexing-second",
+        "date": "2026-12-22",
+        "source": "合成测试样例"
+      },
+      "label": "different",
+      "kind": "synthetic",
+      "reason": "同主体机制但债券期次不同。"
+    },
+    {
+      "left": {
+        "title": "关于开展数据赋能服务业扩能提质行动的通知（发改数据〔2026〕1801号）",
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html",
+        "date": "2026-12-23",
+        "source": "国家发展改革委、国家数据局"
+      },
+      "right": {
+        "title": "国家发展改革委关于另一项数据赋能行动的通知（发改数据〔2026〕1802号）",
+        "url": "https://example.invalid/finfirst-test/ndrc-id",
+        "date": "2026-12-23",
+        "source": "合成测试样例"
+      },
+      "label": "different",
+      "kind": "synthetic",
+      "reason": "文件编号不同。"
+    },
+    {
+      "left": {
+        "title": "首批纳入8家车企 涵盖L2至L4级车辆 本市率先试点智能网联新能源专属车险",
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261211_4983343.html",
+        "date": "2026-12-11",
+        "source": "北京市政府门户转载北京日报"
+      },
+      "right": {
+        "title": "上海首批智能网联新能源汽车专属车险试点",
+        "url": "https://example.invalid/finfirst-test/beijing-other-region",
+        "date": "2026-12-11",
+        "source": "合成测试样例"
+      },
+      "label": "different",
+      "kind": "synthetic",
+      "reason": "城市不同。"
+    }
+  ]
+}

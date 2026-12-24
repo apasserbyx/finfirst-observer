@@ -1,0 +1,845 @@
+{
+  "schema_version": 1,
+  "source_commit": "47b2ef0225f804faffe6053a013de4d48ed7ea5a",
+  "source_blobs": {
+    "feed": "51fe2f4aef86563a14806848445f521aa34c7d15",
+    "sources": "334682ac02159e1b36ea2337e5de288d37d45e78"
+  },
+  "original_counts": {
+    "total": 92,
+    "attemptable": 15,
+    "unsupported": 3,
+    "no_direct": 74,
+    "direct_verified": 18
+  },
+  "records": [
+    {
+      "id": "rp_af09b5361e1b0fa854012754",
+      "url": "https://www.gelonghui.com/live/2824685",
+      "title": "湾区特殊资产投资基金启动，首期预期超过20亿元",
+      "source_domain": "www.gelonghui.com",
+      "source": "格隆汇 · 转引广州日报",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_c52a908969a5913227466fc8",
+      "url": "https://www.yicai.com/brief/103502625.html",
+      "title": "问界宣布成为北京首批智能网联汽车保险试点车企",
+      "source_domain": "www.yicai.com",
+      "source": "第一财经 · 转引问界汽车官微",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_5601523f0267fd07f2e280b0",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html",
+      "title": "国家发展改革委、国家数据局开展数据赋能服务业扩能提质行动",
+      "source_domain": "www.ndrc.gov.cn",
+      "source": "国家发展改革委、国家数据局",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_439927c4818b42eae32fab39",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSXBpQWRQTWtXdnZpTW9ORUdSUVRMNmJGZy1MV3MwSEtJUUdUenNRSnRBU0NPb1NtQk5VU3JQelpUQXY5azlQNlFCaHZhSl84UW13TnlXN21uNG1USWhPdm1Ibw?oc=5",
+      "title": "海尔鑫海汇数科落地全国首单“AI+数字人民币+数字资产”业务",
+      "source_domain": "news.google.com",
+      "source": "移动支付网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_c3186b7a29115d5b4a8b619f",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcnNTdFhqZlFZdmM1dW1uVnEyUDVQLVNIWVNCc1VKamhwUElJWlVMWTBWbVBpeEZMU1ZlWFdZeWdLT3dYcTZjUlJXQkJ4d2hsdEFRc0JER0JyU0tT?oc=5",
+      "title": "佛高区三水园入选全国首批绿色消费试点 系佛山唯一",
+      "source_domain": "news.google.com",
+      "source": "粤港澳都市网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_ee2dc87d022e1afde4764ef7",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rZTBZVEYzSTNCMllTWTFxQU9XV0hmM3RJYkg5WlBXRFVybXJweXhJM2dxOHI5NGZwLWJyMFQxcjFFcHo5ZE5Ea281RWl4M2xlc21jV3dWYw?oc=5",
+      "title": "养老服务信托试点提速：5个月369单、门槛低至5万元，规模化还差什么？",
+      "source_domain": "news.google.com",
+      "source": "AgeClub",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_4577c51f35af9877eb9688c0",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ELTdFUGpBS3p3OUZCZzc1QmRzNVdoRkgtT2loRW1mUTNpUm5WenRLcmdmSERfYnd0TU5XamZuc2hUQ3hjNkZqbXlkT3NhMnhBNzd3Y1cwbFB0LXR0RjBzSFcwQ1FMZWdTVUhraWNhYjNVd1VwaGhMUWNRTmREeUE?oc=5",
+      "title": "问界成为北京首批智能网联汽车保险试点车企：激光雷达、摄像头均在保障范围内",
+      "source_domain": "news.google.com",
+      "source": "新浪财经",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_b0ab23232e0b3b5968ecd991",
+      "url": "https://www.jnjrb.gov.cn/col/col92086/art/2026/art_bcd315f0c8041784b956294da0c6a72e.html",
+      "title": "济南发布科兴制药央地协同增信科创债案例",
+      "source_domain": "www.jnjrb.gov.cn",
+      "source": "济南市委金融办 · 新闻发布会实录",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_fa6fd108c31486202633b95e",
+      "url": "https://xinwen.bjd.com.cn/content/s6b2a0d27e4b0e42f8f047537.html",
+      "title": "机构监护与养老服务信托联动探索两代人照护",
+      "source_domain": "xinwen.bjd.com.cn",
+      "source": "北京日报 · 原创报道",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_3d0a508b25146a6a821e79ea",
+      "url": "https://finance.eastmoney.com/a/202612223961372096.html",
+      "title": "广发、兴业、国信证券拟申请结售汇业务试点资格",
+      "source_domain": "finance.eastmoney.com",
+      "source": "东方财富 · 转载南方都市报",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_6e0aaefbbb38be70674a0716",
+      "url": "https://tt.jxnews.com.cn/news/2912564",
+      "title": "余干汽摩配产业金融链长制试点观察",
+      "source_domain": "tt.jxnews.com.cn",
+      "source": "大江新闻－江西日报 · 原创",
+      "original_group": "unsupported",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_5f318daca01e96b4b4ab596e",
+      "url": "https://fjnews.fjsen.com/wap/2026-12/22/content_32303145.htm",
+      "title": "福建三明将乐县入选绿色消费试点",
+      "source_domain": "fjnews.fjsen.com",
+      "source": "东南网 · 据商务部网站、福建商务",
+      "original_group": "unsupported",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_af420f221883c4ce1550539f",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410716.html",
+      "title": "关于印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》的通知(发改投资〔2026〕1766号)",
+      "source_domain": "www.ndrc.gov.cn",
+      "source": "国家发展改革委",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_2345c79bcb1541a5ae911d52",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261221_1410729.html",
+      "title": "国家发展改革委等部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》",
+      "source_domain": "www.ndrc.gov.cn",
+      "source": "国家发展改革委",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_1dd36af0fbf5b1b923c662b8",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261221_1410728.html",
+      "title": "国家发展改革委有关负责同志就《关于完善民营企业参与国家重大项目建设长效机制的实施方案》答记者问",
+      "source_domain": "www.ndrc.gov.cn",
+      "source": "国家发展改革委",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_4d1825956401b5a7295a8721",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KbmZIbnFuSk45MjdzUG9zc1pmRy1ya0R2a1NkSVl6RG1pWDZWSGtNWHlkeXFPUUZhZ1RhdHZvREVzVzlwblEwV1VhNmwzdHBRUlV1aURKNkEzb25DYndiaA?oc=5",
+      "title": "中国银行上海市分行成功办理国际分拨保税转卖外汇资金结算试点首单业务",
+      "source_domain": "news.google.com",
+      "source": "ThePaper.cn",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_b488759796c884323a0ed8ee",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM1l3Rjd1aWNMMktnMzJTZjEtdVhWTEpxZEVka1loTktaRzRyR01vM2xvZEZtcHVXNUo2bEVwb1ZKd1dxQ3lPN2pEaURYQ19aMkRDODBLZi1FdHVRSzRlVlg1RQ?oc=5",
+      "title": "CGC Digital联手Seedflex 启动零工群体微型融资试点",
+      "source_domain": "news.google.com",
+      "source": "e南洋",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_db856109b15b5074fcda8cfc",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZVJDaHhUazhpV2NRR3lFUkd0TjQ1STFIQ2tNOEh0dU9uZFBKMUpaaVJhZFhmQ2dJNzFFVkJSbWZqLWhuX0J0OEhKOWxHVmNwTEgzWnprVmI5bXJOYTl4cWdPR1RyVjhESk8yb0h6VFRpX1J5YjJyc3g2QzBUSmlFcFF1bV9EYVpXdkgyTw?oc=5",
+      "title": "全市唯一，国家级绿色消费试点！三水乐平凭何入选？",
+      "source_domain": "news.google.com",
+      "source": "21财经",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_097c1af407cede9fe1686e6f",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4MWw4Z3I4eDhzMkUzVmFvTkc2VjZsYnhrTVRldE83MjlNblB4V1RFSllaMUlSaXVaemREY0Fva3JQVEU0TVRVVjdNSEx4cHRWQ25WOXpCZzFXSVJreDVRdFlTVExPSEdxcXAw?oc=5",
+      "title": "悦心健康(002162.SZ)：目前，国内长期护理保险已从局部试点阶段正式迈入全国建制、全面推开的新阶段",
+      "source_domain": "news.google.com",
+      "source": "TradingView",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_fb23b2efd21d8bd9d86bff82",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mQXh0TWVQc2poRnktcTZXRS1HY2daVW1uX3V6TjJJTDZmTEtDRlBWeUJWUWZFX0R0WnRyS2F1OXhsZlFhUUlqR2ZB?oc=5",
+      "title": "景德镇高新区加快推进航空产业“一图四清单”试点建设",
+      "source_domain": "news.google.com",
+      "source": "凤凰网江西",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_62e2d684fdf29b51608eaa49",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEpiN0lHWndwRUQ5SlMxbDN4WnZpanJaZTJDamhnblBKVFFqVGpzVXQtMkpkVmdHNkgzNVhnZ2ZlblVhdHhHTkFSNGoyTmpUOUxDRk1RZGdkQVBUampQNmxwZ3l3ZThrelZTeDg3RzlmUGdjU1NmZXdGb1JSUVR6ZDRpY0xUeTNtUHlnTzBOdm0yOTlBZVFhX2NWZzY4aG93anY1ZnRoOUluRFhNQmc?oc=5",
+      "title": "河内正在试点一种新的经济模式，旨在提高两个乡镇居民的收入。",
+      "source_domain": "news.google.com",
+      "source": "Vietnam.vn",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_5c8a47102193f8b05a5d9c2f",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBITE43ekFqSTQtYUtCUXZ6NlJuVDNsczl3Rnk3QkVueVpuTHpGUWl0ZkpEYy1HSXF4ZkExeDR4em1aYkpVOUVJanJTWHNxX3VzdGZPNXRoSnRwZ2d2eUVtbV9rTXZkWGktbmJkQ2RQTTNuNHdFUHVR?oc=5",
+      "title": "浙外“校校企”共建产业学院首期特训营开营 全国率先探索“外语+工业机器人”复合型人才培养",
+      "source_domain": "news.google.com",
+      "source": "中国教育在线",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_0d45fffe97e854172aefaa50",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oYWVjbmNzSDR2MlJNUVJVYjBkNkJuUU5FV1BXZlVsdEwtcU16TFYzZ1ExRVJxUTJ1dnNMME1aRzFBbjEtNzhXMGJnQk8?oc=5",
+      "title": "兴业银行落地全国首单Token碳足迹贷款",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_28a3ba930a6ee566852d59b0",
+      "url": "https://jrj.sh.gov.cn/ZXYW178/20261221/fadd053813df4d16a26a95a26f12fa49.html",
+      "title": "国家金融监督管理总局修订发布《银行保险机构金融消费投诉处理管理办法》",
+      "source_domain": "jrj.sh.gov.cn",
+      "source": "国家金融监督管理总局 · 上海金融办转载",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_d059e76bcb3ce59ed4cc0167",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWTlWNUZuT0JuRWdyTWRHR05oRFY4ZUthZ3FiT09XRHk3Q0xiLVd2NlRyMjY5alBLUzJNc3REd1k0ZUFVUGt5WWh2OWdDU241WDIwWHpLT2plU0RyVFRLOTgyMA?oc=5",
+      "title": "奥地利奥合国际银行RBI试点稳定币跨境支付，落地加元与兹罗提场景",
+      "source_domain": "news.google.com",
+      "source": "移动支付网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_572fc8c2e387ad1336e4b110",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZbmRXejEteGlRUllmYV9PbFJzX2ZkOGZyam8xMmt4dGllZWhEN1BFYy04ZUtTTU9fdHJ4R2F3V0Q0MGhKMGg1Nk9CNDJ0Unk2TjZjdWtVRzlaOW5O?oc=5",
+      "title": "奥地利复兴银行试点USDC企业跨境支付业务",
+      "source_domain": "news.google.com",
+      "source": "Moomoo",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_9ca53d1b0130dce54b38c6c1",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96STIybFBrRExDNXBnQjA1d3RYdGV5ajJNTG9sQlhZTnItNFpsa3JKSHc4blUyNGEwLVkyUmd2aXNOTFplellvRmxn?oc=5",
+      "title": "彭泽县入选全国绿色消费试点单位 系江西此次唯一入选的试点单位",
+      "source_domain": "news.google.com",
+      "source": "凤凰网江西",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_dbac333f4123f6df4c9ef984",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JS0hNNFFwaTNueEM0QzZzWnBkSV9weXRWeFhUcnJOVlo2b09VaDd4RGZqVXJEUm1yakNXOG1aTVFpcHpkZzVvb1l6N1A?oc=5",
+      "title": "定了！事关唐山大中小学生！2027唐山居民医保缴费截止时间！唐山一地入选！商务部公布绿色消费试点名单",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_819faa1d63611821b1d01e72",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82cV9NVnZxZU80em5EbVRVSjF5dEQtZlpSVzBiQ1YySnZDSEUzSVdHd1RCUEFTN05fYjBIbTdOLW8wcW55enZ3WFFGS3FnY1pTUlVNZnROVVJBOXlpejZlXy11cUsxelNUUTRF?oc=5",
+      "title": "宁洱县推进钠离子电池全产业链应用试点工作",
+      "source_domain": "news.google.com",
+      "source": "云南日报",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_048727db049d69be03683a6d",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qYUVDZXlQUm5QQzl4NEVOQ0x5M2k3ZXU5QWJlQ0F2aTJGRkFaWHBZT3FZb2JHUTBFeHVQMmlsUmV2aE96YmhnTnc4Y0I5U19EQzRXYkFJNEZ4VE9XMG9iMHpyZHB3Zw?oc=5",
+      "title": "试用AI进行试点审判后发现：每5个回答中约有1个出错- 阿视亚经济",
+      "source_domain": "news.google.com",
+      "source": "아시아경제",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_20dedb256018084260a756a2",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55NXBYYVBKcjRGekVCMlMyeWZlMktMNGJVd0R1cnM4blpHdS1kV1h1UUNlY3JvZmFvaTE4UHNMYV9OU2g4am1IS0hkREpHajZyTERZSnpjUzRBVkNwZ1otMll2dklHV1BLYy1fY0ZhaW4?oc=5",
+      "title": "全国首个人工智能产业科协在杭州成立",
+      "source_domain": "news.google.com",
+      "source": "中国科技网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_3ca4be03819cc2fd0dddecac",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyZUNkOXNRYTZYTkxVazVJX0pxVUNyMC1XZ2lYNFR1MlFzRV9CcnVCbkRfXy1UNHpibHhpSlNld25VVElLU3VqZ0dFQWl6Sl90TXJrUWJPa1U2bXd0cy1Ca2J0SW1KMzFrMmc?oc=5",
+      "title": "商务部全国绿色消费试点官宣，山东这三地入选",
+      "source_domain": "news.google.com",
+      "source": "人民网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_0951f589a76505277f4c79ac",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uNlR3SWR5M2RIS29OOUp4cE8wZ2I0VlQ1RWU0WVo3eHdmbERoUEc1MGxpbmNSRlZWckE4MTNjOXJHdG5sU2g5ZFJvRmxma21GMlhvRndtT3lqWkNJSXBGNnQxWTRBdWZBNk5oaHRwS3I4WFU?oc=5",
+      "title": "山东三地入选商务部绿色消费试点名单",
+      "source_domain": "news.google.com",
+      "source": "潮新闻客户端",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_1b603499bc54bed68539cd34",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwVGt5YUFQRkdHU212VzJCRkdoelAycEZSa1VlZjRWVW91WXhRUUpWLVg5UXktUlM1VUt6ZERaSGlwbklGblBHT2o3SXZVOU5LdlQ0WEhLVW5PVFp3WGYwcHpZWDd5X1JE?oc=5",
+      "title": "商务部全国绿色消费试点官宣！山东这三地入选，有你家乡吗_山东新闻",
+      "source_domain": "news.google.com",
+      "source": "大众网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_446eb6db52b8e722deba186a",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RSlk5RW1kVUdNdTZxZ3dVemtfdExPaUs1UkVxcEtpeng1ZnY0SFFoTUlPRE9PWmhoMWZBbHdlamYtdXhLbkwySlY1VDZaQ3Nr?oc=5",
+      "title": "商务部全国绿色消费试点官宣！山东这三地入选，有你家乡吗",
+      "source_domain": "news.google.com",
+      "source": "海报新闻",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_5f8d39b45f8bdcc4fd9c62ed",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qUmFFUXI3R0xaT29mZXd3SWFHN2R0bGd2czlnZ3NHR19wSktkem5QRnFPanQwdEFkLWt3OElBbTZjZkludmtOdGc0eHQ2UFRvNnU0b3ZnUHRfZloteEE?oc=5",
+      "title": "人民号平台 下载客户端 山西两地入选绿色消费试点单位名单",
+      "source_domain": "news.google.com",
+      "source": "https://www.zhshbao.com/",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_ecdfb67787507df2b7fa3bac",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLano5eXpvRDNDUWJGOW1pd2VLT1pwX1ZBOFFZbmwxWko3dG1kV2RHT3ZuRlozZ182M2tIeUVtVjNaVWk2aXhJbWtvdzZMS1pLWVgxMUQyR1JESGVNckE?oc=5",
+      "title": "全国首个人工智能产业科协在杭州成立_中国澳门_新闻",
+      "source_domain": "news.google.com",
+      "source": "华人头条",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_7c8d2774e11706806512d39f",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVRDduRThHTGVKd0FMX0lLZGk5ZWdkRENJejYtNkx2WHV3RG54X2ZZOWo2UFhQYzdkWDJ1eGR6cm1hWDRDVUhheG1NTUM?oc=5",
+      "title": "我市3个产业集群入选省金融支持产业集群对外开放试点",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_2e84605603b8b01d0df1821c",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5URVQ1bXN4ZlQwX0lDQXFzR29SX3Ayb0ZGSU9PQko4NFN0bVcyZXpINnlCaXBvOFgyb0I1bk9rblFKanI2RXp6dXI2WS1PSGo5ZFFuRDg0R2JVOE5TNUJhenpDc0o?oc=5",
+      "title": "全国首个AI产业科协在杭州成立，阿里云牵头",
+      "source_domain": "news.google.com",
+      "source": "Dosya Haber",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_976a6e995bd434127d994d52",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxR3FKTUhmUkNiSzJTZ0ZDZ3hyLUdET1JuY05wWUhsRUtLd0JQbkNhN2dfN0J2RHBfWTNyMnFXdDcyZ3NyZ0J1ZklKenV4WjhCU1d5Mk1yUTBHZnUtR1E?oc=5",
+      "title": "全国首个人工智能产业科协在杭州成立_秘鲁_新闻",
+      "source_domain": "news.google.com",
+      "source": "华人头条",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_c64fa807b91c5abfd8b67626",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93dlBJbGUwQk9xTGJmemltNFdkTTdzc0NFMW1UbnlsdkNMRGlTTVNNMDlwc1RYYzR1aUd0NVpBZUVCdVZrRU9jOE53MWw?oc=5",
+      "title": "【关注】山西两地入选全国绿色消费试点",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_1bb32e5962b6ff6a0477e1c9",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQZHpkUTNDM3JkMHhJT3dhQ2s3TlNxbldWUldsMDRCNktERzU5Y19BczlfeS1TZ1dqRHBaNHh4Uk5FdmtXV3oyNUh6aC0?oc=5",
+      "title": "山西两地入选全国绿色消费试点",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_ba80f4452b54ed63e61556fd",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9POWtWRFlJQWhxRGZmM3NuN1I3R0RKZWdQMzJZMFpBZm9TYmJyVUtsZEhSMXh1VHptc3hGTFNNSFRuU2U4UUdkcGJIYXhjSml4QjZFcnBQOXhYcWRkOVpz?oc=5",
+      "title": "全国首个港口集装箱智慧场站投产运营- 经济",
+      "source_domain": "news.google.com",
+      "source": "中工网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_7d6432c6318a91a61a543b3a",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hSmk2dmhYRWxIOXRTckthbFZfbFlCSDBwTUh1SEU1NndXV2pLX1ZLY1Fzejhrd0FNUnY5OGx2djlxV0JfVkVlWnB4VlA?oc=5",
+      "title": "全国首个产业科协在杭州成立 首批成员覆盖算力到应用",
+      "source_domain": "news.google.com",
+      "source": "www.itsdw.cn",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_6f470d117de47939c973f6fb",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yZDMyRDBRZ2taS3dSRkI4TEkyY25hcWllQ29rcVk2Y1NCNEhhUkxvSk1MZkR5V3lnZU1tb3FqZExJejM0MFl5b3ZBbWYyV3E4c1QtbFN1OFVnR184cXhZdw?oc=5",
+      "title": "珠海一院舍成澳门长者跨境养老试点 首设50名额",
+      "source_domain": "news.google.com",
+      "source": "TDM",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_a1cee2689bad29b7f9dd2af6",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Dd2hGSy1WblVPWDg4am9OZ3JUb2NqelZ2RnNxdUlFUkNpSW5ZbkZUS2pZR0tNUUZzX3NMckl3ZGVzVzZEZWd2eTAySUR6N0ppWVRxUkp0cHZBYk0?oc=5",
+      "title": "国内首个智能网联新能源汽车商业保险在北京试点上线",
+      "source_domain": "news.google.com",
+      "source": "汽车之家",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_270fdb374f6871a0a144bd95",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBINW5xdVo4VDdEQ3F2Z1VWUFdRRzk0b3RrS1JuNnd2QXIwYzBteWhRYnItX1NvbElod2MzMWswaGlmRWh4TlpyazJZeERHanlLaEdkbXNR?oc=5",
+      "title": "全省唯一！成都锦江区“脑机接口”入选 全国首批民营企业应用场景项目发布",
+      "source_domain": "news.google.com",
+      "source": "腾讯新闻",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_33b3db01d07b55a424bd0fc9",
+      "url": "https://www.qingdaonews.com/app/content/2026-12/18/content_23772970.htm",
+      "title": "青岛胶州进入国家绿色消费试点名单",
+      "source_domain": "www.qingdaonews.com",
+      "source": "青岛日报社／观海新闻 · 青岛新闻网",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_500b91c033feb68bc0f5225a",
+      "url": "https://jrj.beijing.gov.cn/tztg/202612/t20261217_4998492.html",
+      "title": "京津冀一项金融科技跨区域创新应用进入测试运行",
+      "source_domain": "jrj.beijing.gov.cn",
+      "source": "中国人民银行北京市分行（北京市地方金融管理局转载）",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_25a9120c16886e7beda173b6",
+      "url": "https://api3.cls.cn/share/article/2566230?app=&os=ios&sv=78315",
+      "title": "地方专项债提前偿还试点再扩围",
+      "source_domain": "api3.cls.cn",
+      "source": "财联社 · 原创报道",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_ae53ddb3a9e3addec7c034d4",
+      "url": "https://jrj.sh.gov.cn/ZXYW178/20261218/668535a6ec10446f911fdad13864fa41.html",
+      "title": "中国金融债券面向全球投资者直投发行首单顺利落地",
+      "source_domain": "jrj.sh.gov.cn",
+      "source": "上海政府金融部门",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_a9223192715aa15921570241",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nZS1NQjVXU0xSVzZ4OHNCbWQ5OXBVLVppSlB4VjRpNG0yTkJ6bURHSzY4S2pzNUg0YmtVM0w3TVhnTW5kUjJnUE9WOXpqckRsWWY1T3E4QzA2bzlTOGJMa0h3?oc=5",
+      "title": "全国首单Token碳足迹贷款落地_股市直击",
+      "source_domain": "news.google.com",
+      "source": "证券之星",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_e17abb700e3c1ab758ed0eab",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zQklOM3FzWU54dFA4bW1OOHVvS0l5eDNZZWY0NUkwb3ZRRUxuMU00dXdranBhRS1MMV96Q21ySEV3ejM5ci1aWEFKdDVIaUV3aEZNZmVjUE91b0hfOURhZw?oc=5",
+      "title": "全国首单Token碳足迹贷款落地",
+      "source_domain": "news.google.com",
+      "source": "东方财富",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_6c118b9d129b7dd3f0a87f0e",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBadlV1cFRkZnB1ZmhhTlJwektvS0pFMlk1dzRWNGVJS3dFX1h4RzlkYnFzd1kxeVBDdkREYXZXQ25TNGpxZU9wdVNrajVFV1YwRTh2ZXhTcDBBVzhvR0VsLQ?oc=5",
+      "title": "《和敏基金会5周年社会价值评估报告》发布：五年捐赠15.7亿元，多项全国首创",
+      "source_domain": "news.google.com",
+      "source": "ThePaper.cn",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_64b593ddce0bc4c5eca824d3",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kRm80YzdhVFRzWG4zQ1d2bXRDcGdoZDFic3RXbnBMbTlnbU1wSWNQVmx1Wkg5OEkyZ2c4elhfZ1JwbTV4bkdWUm00ck1hVFI3QTcxQXhrd1p6TEk2RjJaTUhzc04?oc=5",
+      "title": "南杨州市长Choi Hyundeok 打出关键一招：“全国首创公寓科”……6项施政承诺相关条例获通过- 阿视亚经济",
+      "source_domain": "news.google.com",
+      "source": "아시아경제",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_b39ac2485a7fb60f13fd52ca",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTI4RHNiaTIxbC1DT2ZyLXpmMU84Nk05dTZ4dGVVemUyQzhmWC1IOV9ib3NIeHlrSlRkbGdIakMtbS1QbGxTajZOQjVVM0l2SUI4aVBBajZNWVRZb3MxSk5UMWZ5TWJmc3RCanpxOGdsa2xfR2tVZTFEYXQ5MnJqX0lkX1YyS1I1WWxEcw?oc=5",
+      "title": "海南金融监管局：封关以来，境外贷款、EF账户、跨境资产管理试点三项指标全面提速",
+      "source_domain": "news.google.com",
+      "source": "21财经",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_79ce34a6c3e4281dc39405e3",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94MGJoWE83STA1SnhoSXZUaVFWX3dQeTlQWG40Y0ZGYVBGdGNqZll4dnpLc2RlU0FTc0pEcDVkUllZUzRERnZTbFo4bw?oc=5",
+      "title": "曲靖市麒麟区联社：金融赋能村干部先行先试 稳步探索乡村产业增收新路",
+      "source_domain": "news.google.com",
+      "source": "曲靖珠江网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_cf79b25ff3a4f3404523b861",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fMW9DTTNXd0ZmVDFZUEUxNUZrQkRkSV94Vy1udzIwRnc5SXA3VkxOeERnTDQ4MWlDdWNSTnNERFJ6aWh5d1ZDbW1GazZheU8xbDlzZHZQZDM2NHo5bWwtbXRQa2g4Zw?oc=5",
+      "title": "Tether联合多家机构成立FASE基金会，拟开展稳定币人道援助试点",
+      "source_domain": "news.google.com",
+      "source": "TradingView",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_9c7d360178dc6302010d3b94",
+      "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxQOFRJR1ZwUWIyYlB1aDF5ODcyeFlDQ3RGWEhjMmlxNzdUVWJyb0NMSXVnakVzd2xFMDdSTmNFeFZ4UjNST2QyM0NCajdqaDFEQ0otWDJZc0ZaYm5Ma0VzRmRFT19sWndGb3R2YkFGYXVfOVdPUGNaeERwQllMOEhEaW5vajc3VnM2cERZVTVxLWpMOGNNVkZ4SEJsYWEzTnpDa3JNRExGRGJlanVKbDQtQWNaQVQ4X2ZPSVFDMHhMcGtQMTR3Wm1VN2tXTGJlVWF5Y2R5V1JibXZHUnE1dk1LU2ktaElJZU5IbUxfQmpQOWl2ZWhxZk9MU25IYjNjZlZiaUxDRUhhUjNHc2ZISlNCRHprZkVjZGlOS1paX0tvMmtNb3JWVEY4cFo5NTVhbHF1blRpY1pmeG50VDlULXlsdnV3WkY4a0FieFVFamRZZ3hCcVBieXRkRnZ6a0ZvUmR5ZFg0TC11V3pycG1pQVAwaHozdS13TWp2UWppbzd5MDZzQm9EblQ5TENPTUdpajJnWDVDbEFEOG1FRnoydmdMUThnYTNzQzlIMl9RZQ?oc=5",
+      "title": "区块链与数字资产试点资助计划2.0｜年底截止！企业申请全攻略",
+      "source_domain": "news.google.com",
+      "source": "香港01",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_7534494d78befc773074d349",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTXJfTnpUekdaMWl5UTQzOWNDQmYyMEpVQUNxSDBQTTJHSVYzSnBKWm0xOVFqZkowRFhvWmQxSzhFQnRXN2hQLXpHZXFQUkhaWlNaanJrbUxZQXpaaFMw?oc=5",
+      "title": "全省唯一，浏阳入选全国绿色消费试点",
+      "source_domain": "news.google.com",
+      "source": "新湖南",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_fe261754666baa28bc83d87d",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKdjdoTVpBbEhTMDhFTTh6NjZjUkNUaWE4OGdrX1dFMi1JOFRKdkxmd1d6bDJtSTFxOGZQSXdpb2dBOS1reVQxalE5aTVvSUhJUXJsdkhPZ25QcjdNR3R0ZmpaUF9Nak1BS1pVWXFVYw?oc=5",
+      "title": "威海一地入选全国首批绿色消费试点",
+      "source_domain": "news.google.com",
+      "source": "威海新闻网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_79cdd08dece7600378509578",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MT2ZNZTRHRHlKRFdhaDUxbXloYk4xQ25ReVAtQ29qQlZXYk81NXJzY3R5SjI3OVo5aDhOMFByMXViSTQxb3BjamRCek1sZw?oc=5",
+      "title": "四川唯一！成都市郫都区入选全国绿色消费试点单位",
+      "source_domain": "news.google.com",
+      "source": "川观新闻",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_ece74e037fad50a33c967865",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWUxdFpEZE02WHRVNHExT3RTU0xRY3poNmxwMnptR2d3eDdxM3Rpb01VYTVSVkZxZTRTT1FTYkN0X3MtQ0M2ZHRFU1ZER1VOb1ZPNTM3SlVPVjg5V3o5ZXlSVlVLeGFpSEREbXZfUlY1RDgwTG9jbElUdkhnODltd0J0d3Uzb3V0SW9EVW1mSXI4RkE?oc=5",
+      "title": "海曙入选全国首批绿色消费试点单位，有何特色场景？",
+      "source_domain": "news.google.com",
+      "source": "中国宁波网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_196dd11b6c0da856ea74daa6",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qRU9xbFJSU1pmVXVxWC1JczlrVHlYcnlTY2huU19CVHgyUEtGaF91Yjg4Q2QzdWhyNTBvV0hKZ1h1QWNLeVF4VEc1RERTdG8zbXNWQlpxeXMyYU14aE9FelZ2NmdiaUxKVnA0UlMxNXk5MDRZYUE?oc=5",
+      "title": "[朝闻天下]商务部公布绿色消费试点单位36个",
+      "source_domain": "news.google.com",
+      "source": "CCTV节目官网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_b516442e2d9b5a93eae53b34",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13UFVYaHp1aDNUS1lPVzJxY2dTSGVyR0F2ZGg3YThPS09qTFhhVFdKMFA3ZnVnRmhFdlNMQlBTLUJ4STEyem1CNm0zZWM1akhVUkstaUp3Zi1fcnByMkRQOUtYdmdZUGdzY2dJWHFmUlV3X3I4UXc?oc=5",
+      "title": "[正点财经]商务部公布绿色消费试点单位36个",
+      "source_domain": "news.google.com",
+      "source": "CCTV节目官网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_3f5d420da039defd4508b788",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKcHFWM3lmZV9mcld2WGtsWHRHR2YwSVgtRzJDcHd0VER0TlVKT3cxMWRhUVFDalBwTGxxekJ2NHVzVG5rSXBLUUJRUnU?oc=5",
+      "title": "浏阳入选全国绿色消费试点！系湖南唯一",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_8665797f30ea32be77c481db",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpRHAzeVVCQlk2RnlhSUt6bnMtNWJVRFdUejRTM1NVRzMya3RiX090dldfMks0bXJNaVlmNzM2VUFwaXpoeTNzdktHWjk?oc=5",
+      "title": "唐山一地入选！商务部公布绿色消费试点单位名单",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_33a1b0411dea75f5b9b95794",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RUzJSQkJhaUhwM1pCQVdWTm1MMjVoVHZVVjBWX2Y0c1lFUWE0TzBPNmIyeFN0aUNoanFFOVJrV080THVpNW8zemp2TGM?oc=5",
+      "title": "安庆一地入选全国首批绿色消费试点名单",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_fed252eeb261c139bf642e14",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnWl9Vb2hpQmxXckhRWWpzVzRqRmdOUm5iR0lzMFJPOThmUDlrcDI2NE1OT0FBSlpCQVI5NGRoQS1IUWNvZm1Rbl9qdG1RUkNfVEgxdHFR?oc=5",
+      "title": "安庆潜山市入选全国首批绿色消费试点名单",
+      "source_domain": "news.google.com",
+      "source": "QQ News",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_86dfb4a889589faddb2b2ca7",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xWnViWEZ0TmUyVEFKQkwtSVluRXBiZHBIUDZHTExDMTR6UXlISzRYYlVCMjhEcFVzeTZPQjlueGhUTjlYbm94NXprSDFVRFVMUThZQTl3?oc=5",
+      "title": "天津市唯一！天津经开区入选商务部绿色消费试点",
+      "source_domain": "news.google.com",
+      "source": "QQ News",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_702c8841b8542b230dfc8821",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDMWFfZDFYamd2Nl9QZGgxck1TZElRYU01WXJraVBDekF2V1JpNmlxSlpkeUthTW96NGt1Ml9VN0p2Q3hqRGE5SU0ya0pwZUtGT1BkdVM5ZHdlajlEelBPWA?oc=5",
+      "title": "零毁林大豆供应链试点打通从农场到餐桌全过程",
+      "source_domain": "news.google.com",
+      "source": "东方财富",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_63a3a78b57d725443e65eb9b",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51dldmM0JZZlg4Szd3ZnA3RG1LTndVRUR2NjZWal9iZFFXVW9wOVpGZXp3RzFFVkJuYkZpN2JibTdrWlpHN2JQNWxHNERoSGtaSTVOMVBmb0c?oc=5",
+      "title": "南网数字在投资者关系活动记录表中表示，南方能源行业可信数据空间是国家首批行业可信数据空间创新发展试点，由公司支撑南方电网建设运营。公司依托该空间，从平台技术服务、数据产品化、生态增值服务、定制化服务等多维度，探索“自营+平台”的商业运营模式。",
+      "source_domain": "news.google.com",
+      "source": "Webull",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_a169024f9bda3a30be81d03c",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhbU5fMXplMzBzWU44ZFg2ZHQ3VFh2V1M3QU1XOHMwTk9lVDJxdm5SYjN4bGZSU2NTdjFnZHBlQ0pVNmZ1VzVka1RHYzY1dnN5SU1mUUNRei1XejVIcnM3TU5pUUlNVnFqMy1nRnhwY3U?oc=5",
+      "title": "邵武市以入选省级“三多”改革试点和“四库”联动试点为契机，打通竹产业从资源到价值的堵点——万顷竹海涌“金浪”",
+      "source_domain": "news.google.com",
+      "source": "大武夷新闻网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_2ebe3c142e6f6d7e2226240a",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vc1YzV2ZHUG4za1NNbVpPcFlpMFFTREJ4U0VRdWRacDZ6U2wydHdlMzJudG9kckhuZ19qdEhqNTlGOUVmUGRraWVLNVgzNHhESU1NZmV4S3VkdmNQNjF6TzQ5WFlXVnRxVGdF?oc=5",
+      "title": "定向培养产业工人！三门开展农民工“双提升”试点",
+      "source_domain": "news.google.com",
+      "source": "台州新闻",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_98a4283f3ad996c6ca0d68c7",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IcFpjcFB0OUhNVFRSTGFSMmoydzFtSWNpakpnd3lJTDRQdTVrMUF6MGV2NkZLY0VvNFR0U1poN1dLT0NoWXdhY2ZUcHg?oc=5",
+      "title": "一条蜀道通古今 一片低空启新局——广元抢抓试点机遇推动低空经济从场景落地到产业成势",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_dcf13a158bc6ca662059e008",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yN01aYUk1ODg4S2Q2VURuVzBrSGFJRlR4MnN0N0FwRkZqR3ZVOHdGb1ZtX2pCWElJMWlDUFNlaG5JaG9uRDM0eXZ5WWpJNEU0b0dDQjVFNlZxaGZG?oc=5",
+      "title": "低空经济重点项目丨服务区低空物流示范试点完成首飞",
+      "source_domain": "news.google.com",
+      "source": "低空经济资源网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_07481e78a11c5a6c5a5ca6e8",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1EWG5OYlFoR3ZmbjZGM3FTZEVPdnBYbE04S09IeXJROUlla3Z6bU1qZGI0eW1rbnFDbGVMU2tYZy0yTkJxcmdkbExrZTI?oc=5",
+      "title": "曹妃甸区丨破解机关事业试点养老保险转移难题 实现群众办事“零跑腿”",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_f015dd68db98a3377dc56741",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11dE1nM3ZURElRTXU5cmV0M1VWcWIyMDRSc3dOUHp1ZExGYnRqb19aM3A3TVE3dzAzaU4tMkVUYTYzV2RPTzVLc21RVEtjdTI0akx0dWxlOVZIX2hZMVZz?oc=5",
+      "title": "全国首个港口集装箱智慧场站在青岛自贸片区投产运营_苏里南_新闻",
+      "source_domain": "news.google.com",
+      "source": "华人头条",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_2cd46ce4f3d5be3806449c43",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xRzdDQmZVNllOdlhSOFRDUHRBUFVpU3FSX2psSTVmYUtiVXpuUHlzc3hXUDUzUDZQVEpPSGEtRXpocjBXYUZNUVJ6cnoyZGpHb1V5dEV3?oc=5",
+      "title": "12月8日，国内首个智能网联新能源汽车商业保险在北京试点上线，也被称为“智能网联新能源专属车险”，这款产品以2021版新能源汽车商业车险为基础，保障范围覆盖L2至L4级车辆，并针对自动泊车、高速领航等场景及相关智驾软硬件新增保障选择，它与现有新能源",
+      "source_domain": "news.google.com",
+      "source": "QQ News",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_6b4fb75b842406e710a829ac",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hVmNTbDFGcnhXYnhXNEk2Q0pjR0Y0RUZENjFGVTF0alpaQThWSGlWaU5YODB1dTgxOG1OR2JmUHN5WHBUaXRUSkcwY2hkd2pBSUZSTXRadWc1UDFZZEMzOQ?oc=5",
+      "title": "兴业银行落地全国首单Token碳足迹贷款",
+      "source_domain": "news.google.com",
+      "source": "东方财富",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_8fd232194323a046571d0b11",
+      "url": "https://jrj.sh.gov.cn/ZXYW178/20261217/6b057f3b3afa4ee6901f52e1b151073c.html",
+      "title": "上海外汇管理部门发布货物贸易外汇资金结算试点说明",
+      "source_domain": "jrj.sh.gov.cn",
+      "source": "上海市委金融办 · 来源人民银行上海总部",
+      "original_group": "attemptable",
+      "original_link_status": "direct_verified"
+    },
+    {
+      "id": "rp_17541425ad9f6938409fbd54",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zUUZlU2tkRU1DWVVwaEV5TnBUaUg5eTVCWU9Cc0M4YmhBalBodXRhQ082ampUejdjS3paay14T1ZKWmFZZUNEdkdOb2NOTkdQNkEzZUN6NmRpN3c2YWJfWg?oc=5",
+      "title": "2家券商已启动申请！这一业务，外汇局拟扩大试点",
+      "source_domain": "news.google.com",
+      "source": "证券之星",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_7f6afe1f57262f427e24825d",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbXM5QmlRZWhvSG1oTkZMejQ0WXNMSG01bzd4LXkyMVlOdWhkaEx6N1luQWNWbUlkQWwtWDRyRW82WkZQOVBkenJKdlJDRlZKN2FiVmxZQ001TjlGaDNoSnA3ZjM2cVRSVGx5b0d6TTRCbm9Xa2FaWWo4Rmx0VGVUOVNWRG51VzFaNXh0UQ?oc=5",
+      "title": "商务部公布绿色消费试点单位名单，广州市海珠区入选",
+      "source_domain": "news.google.com",
+      "source": "21财经",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_2b6e76f666de4f430413de5c",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sQ25RdEtGbHp4aXQyQVJkSEgzNV9VQXc3SWNqSDdQSU1hb0pVMlZhaFdhSDBKcXVrRHF6ZTFkWXZybkhhUFRlZ2lMM1VDV0w3ek1VNlRDOXdicHVvcTFVX3VwWktEb3RJR2dmbjlhN2wtZw?oc=5",
+      "title": "商务部公布绿色消费试点单位名单，北京试点单位是通州区",
+      "source_domain": "news.google.com",
+      "source": "京报网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_36e04fae0d19ebf210d6aca0",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hX3B6RHJtWmxSVXE4azZKNGtOajM1U0lPNGljQjlwWUoydnZPMV9qZ2lVdThwdWNCZTNZOFBmYkFvRkhnRjZqb2R6Z3BKaVhBbktzaXlHeXhYNktQdElSXw?oc=5",
+      "title": "商务部公布绿色消费试点单位名单，辽宁两地入选",
+      "source_domain": "news.google.com",
+      "source": "ThePaper.cn",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_48286cb92a5a3446ae62b581",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LalAzNXVWeDhyTzNQLW9WWklVNWY3UkVuMmdsbTFIZks0V1RCbGxJRVM4WXdiZHJQOWsxc0x4UGVRTTkwZkFnSUFvNnVlNlpQLUJWVVBHOXZXUzFBOEdV?oc=5",
+      "title": "全省唯一！浏阳入选全国首批绿色消费试点",
+      "source_domain": "news.google.com",
+      "source": "华声在线",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_e62d7318c5d14fb27c4a05a0",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHT0w1c1F0bTN2cVAzRFlwR1hGSUMwd1BYcEtLcWpRZUdVYjZub3p0TXBHbzNRZzllMml2LWlXMThFMmNXRzRqckxkcFM?oc=5",
+      "title": "商务部最新公示，36个绿色消费试点单位确定",
+      "source_domain": "news.google.com",
+      "source": "凤凰网",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_e7784df133c0011412717853",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KdGNXSlVYTThnYV8wSGZWVHdMTXJnWVk0b2RtdzFCcm5zSk1yUURsU20wNllBWUsxN3BwblNGVmg1X3VaWTRBRUQ0MnAzQ0NmUVU4UThoN1M0WE4teGExM3RIRUU?oc=5",
+      "title": "商务部确定36个绿色消费试点单位，建设周期为两年",
+      "source_domain": "news.google.com",
+      "source": "Dosya Haber",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_451d457ae682bc6e443be94a",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnVmdXUlBhNEwxUkV4YlhqLW5yMmJzcmlOUzVJNTNSamUtd1c0ejVwRmJpVTFyM1BGZXJLWVhWVV9iWGZGSWRmZGlKTU1rckFyaTFyVUl3?oc=5",
+      "title": "增值税申报表试点系列（五）——增值税申报表试点纳税人《业务信息表》“105业务类型”中“出口业务”的子项必须都选么",
+      "source_domain": "news.google.com",
+      "source": "腾讯新闻",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_36c49636a9443a54a637422f",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XMVJFTDZGUE9hQURuRVl6ODcyRjVqcmw1N0ZJSXVXdnE4cnZsQzhyUklVMXVvZVI4eXRuREpqTl9aek5xaDlFSWNPMjhjM25rR0hRakpTRFM?oc=5",
+      "title": "海派乡村新图景丨 魔都农业科创力：从“灾后赔”到“灾前防”，闵行试点农业保险风险减量服务新模式",
+      "source_domain": "news.google.com",
+      "source": "上观新闻",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_80fd8ffc4f1c45fde5decda9",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvUW5nSEJVS1BCVDRmYThSX3BhSld2ZkN4LXQyaVg5MDZFTEhGX1RINEpnWDhzWU5QLWZQODdRamc3SVNTc3VxdWl4SFZEeDJVbGp5WUw5bGdqZlE?oc=5",
+      "title": "北京试点智能网联新能源汽车专属保险",
+      "source_domain": "news.google.com",
+      "source": "汽车之家",
+      "original_group": "no_direct",
+      "original_link_status": "aggregator"
+    },
+    {
+      "id": "rp_5144f302790eb6d1b2208157",
+      "url": "https://jr.jl.gov.cn/jrzx/sbdt/202612/t20261211_3694456.html",
+      "title": "长春开展东北地区首个不动产信托财产登记试点",
+      "source_domain": "jr.jl.gov.cn",
+      "source": "吉林省委金融办 · 官方政策介绍",
+      "original_group": "unsupported",
+      "original_link_status": "direct_verified"
+    }
+  ]
+}

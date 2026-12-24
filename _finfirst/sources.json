@@ -1,0 +1,620 @@
+[
+  {
+    "name": "财政部",
+    "category": "中央机构",
+    "domains": [
+      "mof.gov.cn"
+    ],
+    "indexes": [
+      "https://www.mof.gov.cn/zhengwuxinxi/xinwenlianbo/",
+      "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/"
+    ]
+  },
+  {
+    "name": "中国人民银行",
+    "category": "中央机构",
+    "domains": [
+      "pbc.gov.cn"
+    ]
+  },
+  {
+    "name": "金融监管总局",
+    "category": "中央机构",
+    "domains": [
+      "nfra.gov.cn"
+    ]
+  },
+  {
+    "name": "证监会",
+    "category": "中央机构",
+    "domains": [
+      "csrc.gov.cn"
+    ]
+  },
+  {
+    "name": "国家发展改革委",
+    "category": "中央机构",
+    "domains": [
+      "ndrc.gov.cn"
+    ],
+    "indexes": [
+      "https://www.ndrc.gov.cn/xxgk/zcfb/tz/"
+    ]
+  },
+  {
+    "name": "中国政府网",
+    "category": "中央机构",
+    "domains": [
+      "gov.cn"
+    ],
+    "exact_hosts": [
+      "www.gov.cn",
+      "gov.cn"
+    ]
+  },
+  {
+    "name": "上海政府金融部门",
+    "category": "地方政府",
+    "domains": [
+      "sh.gov.cn",
+      "shhk.gov.cn"
+    ],
+    "indexes": [
+      "https://jrj.sh.gov.cn/ZXYW178/index.html"
+    ]
+  },
+  {
+    "name": "北京政府",
+    "category": "地方政府",
+    "domains": [
+      "beijing.gov.cn"
+    ]
+  },
+  {
+    "name": "广东政府",
+    "category": "地方政府",
+    "domains": [
+      "gd.gov.cn"
+    ]
+  },
+  {
+    "name": "浙江政府",
+    "category": "地方政府",
+    "domains": [
+      "zj.gov.cn"
+    ]
+  },
+  {
+    "name": "江苏政府",
+    "category": "地方政府",
+    "domains": [
+      "jiangsu.gov.cn"
+    ]
+  },
+  {
+    "name": "湖北政府",
+    "category": "地方政府",
+    "domains": [
+      "hubei.gov.cn",
+      "wuhan.gov.cn"
+    ]
+  },
+  {
+    "name": "山东政府",
+    "category": "地方政府",
+    "domains": [
+      "shandong.gov.cn"
+    ]
+  },
+  {
+    "name": "四川政府",
+    "category": "地方政府",
+    "domains": [
+      "sc.gov.cn"
+    ]
+  },
+  {
+    "name": "中国银行",
+    "category": "金融机构",
+    "domains": [
+      "boc.cn"
+    ]
+  },
+  {
+    "name": "工商银行",
+    "category": "金融机构",
+    "domains": [
+      "icbc.com.cn"
+    ]
+  },
+  {
+    "name": "建设银行",
+    "category": "金融机构",
+    "domains": [
+      "ccb.com"
+    ]
+  },
+  {
+    "name": "农业银行",
+    "category": "金融机构",
+    "domains": [
+      "abchina.com"
+    ]
+  },
+  {
+    "name": "兴业银行",
+    "category": "金融机构",
+    "domains": [
+      "cib.com.cn"
+    ]
+  },
+  {
+    "name": "招商银行",
+    "category": "金融机构",
+    "domains": [
+      "cmbchina.com"
+    ]
+  },
+  {
+    "name": "中国人保",
+    "category": "金融机构",
+    "domains": [
+      "picc.com.cn",
+      "picc.com"
+    ]
+  },
+  {
+    "name": "中国新闻网",
+    "category": "财经媒体",
+    "domains": [
+      "chinanews.com.cn",
+      "chinanews.com"
+    ],
+    "feeds": [
+      "https://www.chinanews.com.cn/rss/finance.xml",
+      "https://www.chinanews.com.cn/rss/scroll-news.xml"
+    ]
+  },
+  {
+    "name": "证券时报",
+    "category": "财经媒体",
+    "domains": [
+      "stcn.com"
+    ],
+    "indexes": [
+      "https://www.stcn.com/"
+    ]
+  },
+  {
+    "name": "上海证券报 · 中国证券网",
+    "category": "财经媒体",
+    "domains": [
+      "cnstock.com"
+    ]
+  },
+  {
+    "name": "第一财经",
+    "category": "财经媒体",
+    "domains": [
+      "yicai.com"
+    ]
+  },
+  {
+    "name": "21世纪经济报道",
+    "category": "财经媒体",
+    "domains": [
+      "21jingji.com",
+      "21jingji.com.cn"
+    ],
+    "exact_hosts": [
+      "www.21jingji.com",
+      "m.21jingji.com"
+    ],
+    "article_paths": {
+      "www.21jingji.com": [
+        "/article/20[0-9]{6}/[a-zA-Z0-9_-]+/[a-fA-F0-9]{32}\\.html"
+      ],
+      "m.21jingji.com": [
+        "/article/20[0-9]{6}/[a-zA-Z0-9_-]+/[a-fA-F0-9]{32}\\.html"
+      ]
+    },
+    "aliases": [
+      "21财经",
+      "21经济网"
+    ],
+    "indexes": [
+      "https://www.21jingji.com/"
+    ]
+  },
+  {
+    "name": "东方财富",
+    "category": "财经媒体",
+    "domains": [
+      "eastmoney.com"
+    ],
+    "exact_hosts": [
+      "finance.eastmoney.com"
+    ],
+    "article_paths": {
+      "finance.eastmoney.com": [
+        "/a/20[0-9]{6}[0-9]+\\.html"
+      ]
+    },
+    "aliases": [
+      "东方财富网"
+    ],
+    "indexes": []
+  },
+  {
+    "name": "财联社",
+    "category": "财经媒体",
+    "domains": [
+      "cls.cn"
+    ]
+  },
+  {
+    "name": "中国银行业协会",
+    "category": "行业协会",
+    "domains": [
+      "china-cba.net"
+    ]
+  },
+  {
+    "name": "中国证券投资基金业协会",
+    "category": "行业协会",
+    "domains": [
+      "amac.org.cn"
+    ]
+  },
+  {
+    "name": "中国保险行业协会",
+    "category": "行业协会",
+    "domains": [
+      "iachina.cn"
+    ]
+  },
+  {
+    "name": "中国证券业协会",
+    "category": "行业协会",
+    "domains": [
+      "sac.net.cn"
+    ]
+  },
+  {
+    "name": "格隆汇",
+    "category": "财经媒体",
+    "domains": [
+      "gelonghui.com"
+    ]
+  },
+  {
+    "name": "济南金融办",
+    "category": "地方政府",
+    "domains": [
+      "jnjrb.gov.cn"
+    ]
+  },
+  {
+    "name": "北京日报",
+    "category": "财经媒体",
+    "domains": [
+      "bjd.com.cn"
+    ]
+  },
+  {
+    "name": "青岛新闻网",
+    "category": "财经媒体",
+    "domains": [
+      "qingdaonews.com"
+    ]
+  },
+  {
+    "name": "吉林省委金融办",
+    "category": "地方政府",
+    "domains": [
+      "jr.jl.gov.cn"
+    ],
+    "exact_hosts": [
+      "jr.jl.gov.cn"
+    ],
+    "article_paths": {
+      "jr.jl.gov.cn": [
+        "/jrzx/(?:sbdt|jrdt)/20[0-9]{4}/t20[0-9]{6}_[0-9]+\\.html"
+      ]
+    },
+    "aliases": [
+      "吉林省委金融办 · 官方政策介绍",
+      "吉林省地方金融管理局"
+    ],
+    "indexes": [
+      "https://jr.jl.gov.cn/jrzx/sbdt/"
+    ],
+    "date_indexes": [],
+    "catalogue_note": "公开工作动态栏目，站点主办机构明确；2026-12-23 栏目可见原有试点条目。"
+  },
+  {
+    "name": "东南网福建频道",
+    "category": "财经媒体",
+    "domains": [
+      "fjnews.fjsen.com"
+    ],
+    "exact_hosts": [
+      "fjnews.fjsen.com"
+    ],
+    "article_paths": {
+      "fjnews.fjsen.com": [
+        "/(?:wap/)?20[0-9]{2}-[0-9]{2}/[0-9]{2}/content_[0-9]+\\.htm"
+      ]
+    },
+    "aliases": [
+      "东南网",
+      "东南网 · 据商务部网站、福建商务"
+    ],
+    "indexes": [
+      "https://fjnews.fjsen.com/fjssyw.htm",
+      "https://fjnews.fjsen.com/node_844.htm"
+    ],
+    "date_indexes": [],
+    "catalogue_note": "公开福建要闻、经济栏目；不是所有报道原创，仍核内容来源。"
+  },
+  {
+    "name": "大江新闻",
+    "category": "财经媒体",
+    "domains": [
+      "tt.jxnews.com.cn"
+    ],
+    "exact_hosts": [
+      "tt.jxnews.com.cn"
+    ],
+    "article_paths": {
+      "tt.jxnews.com.cn": [
+        "/news/[0-9]+"
+      ]
+    },
+    "aliases": [
+      "大江新闻－江西日报 · 原创",
+      "江西日报",
+      "大江新闻-江西日报"
+    ],
+    "indexes": [
+      "https://tt.jxnews.com.cn/JXNews?app=jxxbtk",
+      "https://tt.jxnews.com.cn/Economy"
+    ],
+    "date_indexes": [],
+    "catalogue_note": "页面可列文章与日期但链接不含日期，需核正文发布时间。"
+  },
+  {
+    "name": "凤凰网",
+    "category": "财经媒体",
+    "domains": [
+      "news.ifeng.com"
+    ],
+    "exact_hosts": [
+      "news.ifeng.com",
+      "finance.ifeng.com"
+    ],
+    "article_paths": {
+      "news.ifeng.com": [
+        "/c/[A-Za-z0-9]+",
+        "/a/20[0-9]{6}/[0-9]+_0\\.shtml"
+      ],
+      "finance.ifeng.com": [
+        "/c/[A-Za-z0-9]+",
+        "/a/20[0-9]{6}/[0-9]+_0\\.shtml"
+      ]
+    },
+    "aliases": [],
+    "indexes": [
+      "https://news.ifeng.com/",
+      "https://finance.ifeng.com/"
+    ],
+    "date_indexes": [],
+    "catalogue_note": "全国资讯/财经公开栏目；不允许用户个人页、论坛及未核地区子站。"
+  },
+  {
+    "name": "凤凰网江西",
+    "category": "财经媒体",
+    "domains": [
+      "jx.ifeng.com"
+    ],
+    "exact_hosts": [
+      "jx.ifeng.com"
+    ],
+    "article_paths": {
+      "jx.ifeng.com": [
+        "/c/[A-Za-z0-9]+"
+      ]
+    },
+    "aliases": [
+      "凤凰网江西频道"
+    ],
+    "indexes": [
+      "https://jx.ifeng.com/"
+    ],
+    "date_indexes": [],
+    "catalogue_note": "江西频道独立路由，不与全国站自动互换。"
+  },
+  {
+    "name": "移动支付网",
+    "category": "财经媒体",
+    "domains": [
+      "www.mpaypass.com.cn"
+    ],
+    "exact_hosts": [
+      "www.mpaypass.com.cn",
+      "m.mpaypass.com.cn"
+    ],
+    "article_paths": {
+      "www.mpaypass.com.cn": [
+        "/news/20[0-9]{4}/[0-9]{8}\\.html"
+      ],
+      "m.mpaypass.com.cn": [
+        "/news/20[0-9]{4}/[0-9]{8}\\.html"
+      ]
+    },
+    "aliases": [],
+    "indexes": [
+      "https://www.mpaypass.com.cn/news/"
+    ],
+    "date_indexes": [],
+    "catalogue_note": "仅公开资讯栏目。站内搜索要求人机验证，禁止自动调用；不得使用代理、伪装 UA 绕过。"
+  },
+  {
+    "name": "澎湃新闻",
+    "category": "财经媒体",
+    "domains": [
+      "www.thepaper.cn"
+    ],
+    "exact_hosts": [
+      "www.thepaper.cn",
+      "m.thepaper.cn"
+    ],
+    "article_paths": {
+      "www.thepaper.cn": [
+        "/newsDetail_forward_[0-9]+"
+      ],
+      "m.thepaper.cn": [
+        "/newsDetail_forward_[0-9]+"
+      ]
+    },
+    "aliases": [
+      "ThePaper.cn",
+      "澎湃"
+    ],
+    "indexes": [],
+    "date_indexes": [
+      "https://m.thepaper.cn/expressNews/{date}"
+    ],
+    "catalogue_note": "按日快讯公开归档；该日期模板仅在最近8天使用。其主页 web 访问失败，保留按日快讯候选；不等于原报道原创。"
+  },
+  {
+    "name": "证券之星",
+    "category": "财经媒体",
+    "domains": [
+      "wap.stockstar.com"
+    ],
+    "exact_hosts": [
+      "wap.stockstar.com",
+      "stock.stockstar.com"
+    ],
+    "article_paths": {
+      "wap.stockstar.com": [
+        "/detail/[A-Z]{2}20[0-9]{6}[0-9]+"
+      ],
+      "stock.stockstar.com": [
+        "/[A-Z]{2}20[0-9]{6}[0-9]+\\.shtml"
+      ]
+    },
+    "aliases": [],
+    "indexes": [],
+    "date_indexes": [],
+    "catalogue_note": "已核公开正文路径；股票频道首页不可用，暂无实证栏目，仅受限来源发现。"
+  },
+  {
+    "name": "新浪财经",
+    "category": "财经媒体",
+    "domains": [
+      "finance.sina.com.cn"
+    ],
+    "exact_hosts": [
+      "finance.sina.com.cn"
+    ],
+    "article_paths": {
+      "finance.sina.com.cn": [
+        "/(?:[a-zA-Z0-9_-]+/)+20[0-9]{2}-[0-9]{2}-[0-9]{2}/doc-[a-zA-Z0-9]+\\.shtml"
+      ]
+    },
+    "aliases": [],
+    "indexes": [
+      "https://finance.sina.com.cn/"
+    ],
+    "date_indexes": [],
+    "catalogue_note": "仅财经主站公开文章；不接入博客和用户账号。"
+  },
+  {
+    "name": "中国科技网",
+    "category": "财经媒体",
+    "domains": [
+      "stdaily.com"
+    ],
+    "exact_hosts": [
+      "www.stdaily.com"
+    ],
+    "article_paths": {
+      "www.stdaily.com": [
+        "/web/[a-zA-Z0-9_-]+/20[0-9]{2}-[0-9]{2}/[0-9]{2}/content_[0-9]+\\.html"
+      ]
+    },
+    "aliases": [
+      "科技日报"
+    ],
+    "indexes": [],
+    "catalogue_note": "已核科技日报公开新闻正文，栏目根页未证可用，故仅发布者域名候选发现。"
+  },
+  {
+    "name": "人民网",
+    "category": "财经媒体",
+    "domains": [
+      "people.com.cn"
+    ],
+    "exact_hosts": [
+      "finance.people.com.cn",
+      "sd.people.com.cn"
+    ],
+    "article_paths": {
+      "finance.people.com.cn": [
+        "/n[12]/20[0-9]{2}/[0-9]{4}/c[0-9]+-[0-9]+\\.html"
+      ],
+      "sd.people.com.cn": [
+        "/n[12]/20[0-9]{2}/[0-9]{4}/c[0-9]+-[0-9]+\\.html"
+      ]
+    },
+    "aliases": [],
+    "indexes": [
+      "https://finance.people.com.cn/"
+    ],
+    "catalogue_note": "仅经济科技频道和已核山东频道路径，不使用全域用户资源；同源转载必须明示。"
+  },
+  {
+    "name": "中工网",
+    "category": "财经媒体",
+    "domains": [
+      "workercn.cn"
+    ],
+    "exact_hosts": [
+      "www.workercn.cn"
+    ],
+    "article_paths": {
+      "www.workercn.cn": [
+        "/c/20[0-9]{2}-[0-9]{2}-[0-9]{2}/[0-9]+\\.shtml"
+      ]
+    },
+    "aliases": [],
+    "indexes": [
+      "https://www.workercn.cn/"
+    ],
+    "catalogue_note": "公开新闻首页与文章，保留页面中真实稿源，不等于原创。"
+  },
+  {
+    "name": "商务部",
+    "category": "中央机构",
+    "domains": [
+      "mofcom.gov.cn"
+    ],
+    "exact_hosts": [
+      "www.mofcom.gov.cn"
+    ],
+    "article_paths": {
+      "www.mofcom.gov.cn": [
+        "/(?:[a-zA-Z0-9_-]+/)+art/20[0-9]{2}/art_[a-f0-9]{32}\\.html"
+      ]
+    },
+    "aliases": [
+      "中华人民共和国商务部"
+    ],
+    "indexes": [
+      "https://www.mofcom.gov.cn/"
+    ],
+    "catalogue_note": "官方公开首页；公示与正式名单必须分辨，涉及同一试点不等于同一案例。"
+  }
+]

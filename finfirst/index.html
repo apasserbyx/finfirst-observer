@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="首创观察，关注经济金融创新、政策与先行试点的公共报道。">
+<title>首创观察 · apasserbyx</title>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="stylesheet" href="./style.css?v=reader-2">
+<script defer src="./seed.js?v=reader-2"></script><script defer src="./app.js?v=reader-2"></script>
+</head>
+<body>
+<a class="skip" href="#library">跳到报道</a>
+<header class="masthead"><a href="https://apasserbyx.github.io/" class="logo" aria-label="返回 apasserbyx 首页">apasserbyx</a><nav aria-label="首创观察导航">
+ <a href="#library" aria-current="page">观察</a><a href="./reports/">日报</a><button id="favorites-nav" type="button">收藏 <span id="favorite-count">0</span></button><a href="https://apasserbyx.github.io/">返回博客 ↗</a>
+</nav></header>
+<main class="wrap">
+<section class="intro" id="today"><div><p class="overline">经济 · 金融 · 财政</p><h1>首创观察<span>.</span></h1><p class="intro-description">关注经济金融创新、政策与先行试点。</p></div>
+<div class="intro-aside"><a class="daily-link" href="./reports/"><b>查看日报 ↗</b><span>按日整理，兼顾历史报道</span></a><p id="sync" role="status">正在加载报道…</p><p id="sync-detail" class="muted" role="status"></p></div></section>
+<section id="library" class="library" aria-label="报道浏览">
+ <div class="reading-head"><h2>报道与政策</h2><div class="tabs" role="group" aria-label="阅读范围"><button id="view-all" aria-pressed="true">全部</button><button id="view-curated" aria-pressed="false">精选</button><button id="view-favorites" aria-pressed="false">收藏</button></div></div>
+ <div class="filter-panel">
+  <label for="q" class="search"><span class="search-mark" aria-hidden="true">⌕</span><input type="search" id="q" placeholder="搜索标题、机构、地区或关键词" autocomplete="off"><span class="sr-only">搜索报道</span></label>
+  <div class="filter-line">
+   <div class="date-basis" role="group" aria-label="日期口径"><button id="basis-publication" type="button" aria-pressed="true">按发布</button><button id="basis-discovery" type="button" aria-pressed="false">按新发现</button></div>
+   <div class="date-presets" role="group" aria-label="日期快捷选择"><button type="button" id="date-today" aria-pressed="true">今天</button><button type="button" id="date-yesterday" aria-pressed="false">昨天</button><button type="button" id="date-week" aria-pressed="false">近7天</button><button type="button" id="date-all" aria-pressed="false">全部日期</button><button type="button" id="date-unknown" aria-pressed="false">日期待核</button></div>
+   <div class="date-selection"><button type="button" id="date-prev" aria-label="前一天">‹</button><label for="date-picker" class="sr-only">选日期</label><input type="date" id="date-picker"><button type="button" id="date-next" aria-label="后一天">›</button></div>
+  </div>
+  <div class="filter-line topics-line" id="topics"><span class="muted">专题</span><div id="topic-list" aria-label="专题快速过滤"></div></div>
+  <div class="filter-line compact-options">
+   <label>内容类型<select id="content-type"><option value="">全部内容</option><option value="policy">政策及相关报道</option><option value="policy_document">政策原文</option><option value="policy_explainer">政策解读与相关报道</option><option value="case_report">案例与报道</option></select></label>
+   <label>领域<select id="domain"><option value="">全部领域</option><option>金融</option><option>财政</option><option>经济</option></select></label>
+   <details class="more-filters"><summary>更多筛选</summary><div class="filter-line">
+    <label>创新口径<select id="kind"><option value="">全部口径</option><option value="first">首创与率先</option><option value="pilot">试点探索</option></select></label>
+    <label>来源质量<select id="quality"><option value="">全部线索</option><option value="verified">有已核入口和摘要</option><option value="manual">精选案例</option><option value="direct">发布者链接</option><option value="pending">需核对</option></select></label>
+    <label>排序<select id="sort"><option value="new">最新优先</option><option value="curated">精选优先</option></select></label>
+    <button id="date-share" type="button" class="minor">复制日期链接</button><button id="download" type="button" class="minor">导出当前筛选</button>
+   </div><p id="share-status" class="muted" role="status" hidden></p></details>
+  </div>
+ </div>
+ <p id="date-hint" class="muted date-hint"></p>
+ <section class="linked-panel" id="report-detail-panel" aria-label="单篇报道" hidden></section>
+ <section class="linked-panel" id="event-panel" aria-label="关联报道" hidden></section>
+ <p id="count" class="result-count" role="status"></p>
+ <div id="list"></div>
+ <div class="load"><button id="load-more" type="button" hidden>加载更多 ↓</button></div>
+ <noscript><p>报道索引需启用 JavaScript。<a href="./reports/">查看静态日报</a>（不需要 JavaScript）。</p></noscript>
+</section>
+<footer id="coverage"><span id="auto-detail" aria-hidden="true"></span><span id="overview" aria-hidden="true"></span><div><strong>首创观察 / apasserbyx</strong><p>报道整理供研究参考。“全国首创”等沿用来源表述，不代表独立认定。政策印发日、网页发布日期及收录时间有别，详情以来源为准。收藏仅保存在本浏览器。</p></div><div class="foot-links"><a href="./reports/">历史日报</a><a href="https://apasserbyx.github.io/">返回博客 ↗</a></div></footer>
+</main>
+</body></html>
