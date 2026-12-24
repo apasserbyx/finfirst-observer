@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:32:33.838970+08:00",
+  "generated_at": "2026-12-24T15:09:36.426613+08:00",
   "records": {
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcnNTdFhqZlFZdmM1dW1uVnEyUDVQLVNIWVNCc1VKamhwUElJWlVMWTBWbVBpeEZMU1ZlWFdZeWdLT3dYcTZjUlJXQkJ4d2hsdEFRc0JER0JyU0tT?oc=5": {
       "last_attempt_at": "2026-12-23T15:41:29.618006+08:00",
@@ -297,20 +297,52 @@
       "reason_code": "no_candidate",
       "status": "not_found",
       "consecutive_failures": 1
+    },
+    "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410782.html": {
+      "last_attempt_at": "2026-12-24T15:09:28.167029+08:00",
+      "checked_at": "2026-12-24T15:09:28.737320+08:00",
+      "attempt_status": "unavailable",
+      "reason_code": "robots_unavailable",
+      "status": "unavailable",
+      "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLVhhb0FMZ0NYUkdDUzN6UTIxVF9GVDg5RW83V2NDdzZ5MEtHSTJ2UmgxR2QzZ1FFeEJ5T05UWmxvdHpReGRtLUZGVW9XR3JrLUZpSU96M09qU05ZLXlXZDgzcFRINGpjdzJMWkVLczYtUVZCV2JsWDBackRtSEw3bWlucFMxeXc?oc=5": {
+      "last_attempt_at": "2026-12-24T15:09:28.737346+08:00",
+      "checked_at": "2026-12-24T15:09:30.990695+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IcFpjcFB0OUhNVFRSTGFSMmoydzFtSWNpakpnd3lJTDRQdTVrMUF6MGV2NkZLY0VvNFR0U1poN1dLT0NoWXdhY2ZUcHg?oc=5": {
+      "last_attempt_at": "2026-12-24T15:09:30.990723+08:00",
+      "checked_at": "2026-12-24T15:09:35.957653+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RUzJSQkJhaUhwM1pCQVdWTm1MMjVoVHZVVjBWX2Y0c1lFUWE0TzBPNmIyeFN0aUNoanFFOVJrV080THVpNW8zemp2TGM?oc=5": {
+      "last_attempt_at": "2026-12-24T15:09:35.957676+08:00",
+      "checked_at": "2026-12-24T15:09:36.426538+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
     }
   },
   "stats": {
     "deferred": 0,
-    "indexed": 111,
-    "existing_direct": 20,
-    "eligible": 42,
-    "unsupported": 49,
-    "attempted": 2,
+    "indexed": 115,
+    "existing_direct": 21,
+    "eligible": 44,
+    "unsupported": 50,
+    "attempted": 4,
     "new_verified": 0,
-    "not_found": 2,
+    "not_found": 3,
     "ambiguous": 0,
-    "unavailable": 0,
+    "unavailable": 1,
     "verified": 0,
-    "status": "completed"
+    "status": "partial"
   }
 }
