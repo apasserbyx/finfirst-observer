@@ -98,13 +98,11 @@ def report_item(rep):
     issue_html = f'<p class="metadata">文件落款：{esc(issued)}（非网页发布日期）</p>' if valid_date(issued) else ""
     evidence = rep.get("evidence")
     evidence_html = f'<p class="evidence">来源证据：{esc(evidence)}</p>' if isinstance(evidence, str) and evidence.strip() else ""
-    detail_url = safe_url(rep.get('url'))
-    detail_link = '<a class="event-link" href="../../?report=' + quote(detail_url,safe='') + '#report-detail-panel">进入案例 · 查看当前自动详解状态 ↗</a>' if detail_url else ''
     source_name = esc(rep.get("source") or "来源未知")
     origin = rep.get('entry_origin')
     origin_html = '<span class="tag neutral">事件补充来源</span>' if origin in ('supplemental','event_supplemental','event_supplement','supplemental_report','event_source','supplemental_source') else ''
     return f'''<li class="report-item"><div class="labels"><span class="tag">{esc(content_type)}</span><span class="tag neutral">{esc(role)}</span><span class="tag neutral">{esc(link_label)}</span>{origin_html}</div><h4>{title}</h4>
-    <p class="metadata">来源：{source_name} · 发布日期：{date_text} · 首次收录：{seen}（不是发布日期）</p>{issue_html}{summary_html}{evidence_html}{detail_link}</li>'''
+    <p class="metadata">来源：{source_name} · 发布日期：{date_text} · 首次收录：{seen}（不是发布日期）</p>{issue_html}{summary_html}{evidence_html}</li>'''
 
 
 def section(title, code, description, groups, count_text, empty):
@@ -137,37 +135,8 @@ def page(title, page_body, index=False):
 <body><a class="skip" href="#report-main">跳到正文</a><header class="page-header"><div class="wrap header-flex"><a class="brand" href="{home}"><span class="mark" aria-hidden="true">Ｆ</span><span>首创观察<small>FINFIRST / 日报</small></span></a>
 <nav aria-label="日报导航"><a href="{home}">案例库</a><a href="{archive}">日报索引</a><a href="https://apasserbyx.github.io/">漫游实验室</a></nav></div></header>
 <main class="wrap" id="report-main">{page_body}</main>
-<footer class="wrap footer"><p><strong>首创观察</strong> · 经济金融创新情报索引</p><p>资料用于研究参考，首创、全国首单等说法沿用来源口径，不等于独立核实或投资建议。</p><p class="print-help">按 Ctrl＋P（手机浏览器选择打印）可打印或另存 PDF；报告为网页，不是已生成的 PDF 或 Word 文件。</p><a href="{home}">返回案例库</a> · <a href="{home}#coverage">查看当前原文覆盖对照（非该日回溯指标）</a></footer>
+<footer class="wrap footer"><p><strong>首创观察</strong> · 经济金融创新情报索引</p><p>资料用于研究参考，首创、全国首单等说法沿用来源口径，不等于独立核实或投资建议。</p><p class="print-help">按 Ctrl＋P（手机浏览器选择打印）可打印或另存 PDF；报告为网页，不是已生成的 PDF 或 Word 文件。</p><a href="{home}">返回案例库</a></footer>
 </body></html>'''
-
-
-def automatic_detail_section(data):
-    details = data.get("automatic_details")
-    details = details if isinstance(details, dict) else {}
-    available = details.get("available") is True
-    count_text = count(details.get("count")) if available else "未知"
-    cards = []
-    if available:
-        for entry in arr(details.get("newly_readable")):
-            if not isinstance(entry, dict):
-                continue
-            case_url = safe_url(entry.get("url"))
-            source_url = safe_url(entry.get("source_url")) or case_url
-            if not case_url:
-                continue
-            label = esc(entry.get("title") or "公开来源详解")
-            state = {"ready": "可读资料", "partial": "部分资料"}.get(entry.get("status"), "提取状态待核")
-            case_link = '../../?report=' + quote(case_url, safe='') + '#report-detail-panel'
-            direct_link = f'<a class="event-link" href="{esc(source_url)}" target="_blank" rel="noopener noreferrer">原文出处 ↗</a>' if source_url else ""
-            cards.append(f'<article class="report-group"><span class="group-label">{esc(state)} · 自动原文提取</span><h3><a href="{case_link}">{label}</a></h3><p class="metadata">来源：{esc(entry.get("source") or "见原文")} · 首次获得正文信息：{stamp(entry.get("first_detail_at"))}（非发布日期）</p><a class="event-link" href="{case_link}">进入案例 · 查看当前自动详解 ↗</a> {direct_link}</article>')
-    if not available:
-        empty = '<p class="empty">该日报未取得自动详解的历史提取时间记录，数量未知；不将后来生成的详解冒充该日新增。</p>'
-    elif details.get("count") == 0:
-        empty = '<p class="empty">已留存的自动详解索引中，本日首次提取可读正文信息为 0 条；不代表全网没有报道。</p>'
-    else:
-        empty = '<p class="empty">尚无可安全展示的详解入口；请核对索引记录。</p>'
-    return f'''<section class="report-section" id="automatic-details"><div class="section-heading"><p class="eyebrow">AUTOMATIC DETAILS</p><h2>本日首次提取的正文信息</h2><span class="section-count">{count_text} 条详解</span></div>
-    <p class="section-description">单独记录自动详解首次获得可定位正文信息的北京时间，不是本日报道发布时间、新发现条目或事件新增证据；不加入上方三个报道统计。自动提取不等于人工校对或独立验证首创。</p><p class="metadata">详解索引扫描时间：{stamp(details.get("detail_scan_at"))}</p>{"".join(cards) or empty}</section>'''
 
 
 def render_report(data):
@@ -195,11 +164,10 @@ def render_report(data):
     body = f'''<section class="hero"><p class="eyebrow">FINFIRST DAILY / 北京时间</p><h1>{esc(title)}</h1><p>区分当天发布、新发现的历史或待核报道，以及既有事件新增证据。</p><div class="report-navigation">{date_nav}</div></section>
 <section class="coverage" aria-label="索引数据口径"><strong>{esc(status(coverage.get("scan_status")))}</strong><p>{esc(historical)} {esc(caveat)}</p><p class="metadata">索引截至：{stamp(data.get("as_of"))} · 报告生成：{stamp(data.get("generated_at"))} · 最近采集尝试：{stamp(coverage.get("attempted_at"))} · 最近成功：{stamp(coverage.get("last_success"))}</p></section>
 <section class="metrics" aria-label="日报统计">{metrics}</section><p class="metric-note">三类按已确认发布、既有事件新增已核证据、首次发现历史／待核报道的优先级互斥分配，不重复计算同一条报道。审定事件组不等于现实中新发生的独立事件数或独立证据数。</p>
-<nav class="section-nav" aria-label="跳转日报栏目"><a href="#published">01 当天确认发布</a><a href="#discovered">02 其他日期新发现</a><a href="#evidence">03 既有事件新增证据</a><a href="#automatic-details">自动详解补充</a></nav>
+<nav class="section-nav" aria-label="跳转日报栏目"><a href="#published">01 当天确认发布</a><a href="#discovered">02 其他日期新发现</a><a href="#evidence">03 既有事件新增证据</a></nav>
 {section("当天确认发布", "published", "只收已确认网页发布日期为本日的报道；文件落款日期与发布时间分开，聚合标题不冒充政策原文。 "+published_breakdown, sections.get("published"), f'{count(c.get("publication_reports"))} 条报道 · {count(c.get("publication_events"))} 个审定事件组', "本索引暂无本日已确认发布记录。"+caveat)}
 {section("新发现：历史报道或日期待核", "discovered", "首次观察到但网页发布日期较早、不同或尚未核实的报道；不把历史报道当成本日发布，也不回填未知收录时间。", sections.get("new_discoveries"), f'{count(c.get("new_reports"))} 条报道', "暂无符合该口径的新发现。历史首次收录未知的条目未回填。")}
 {section("既有事件新增已核证据", "evidence", "只展示符合新增已核证据口径的既有事件报道；同源转载、聚合别名和重复链接不冒充独立证据。", sections.get("new_evidence"), f'{count(c.get("progress_reports"))} 条证据报道 · {count(c.get("progress_event_groups"))} 个审定事件组', "暂无新增已核证据记录（不能据此认定事件无后续）。")}
-{automatic_detail_section(data)}
 <section class="coverage"><h2>统计与使用说明</h2><ul>{notes}<li>所有“首创”仍以来源表述为准，未独立认定。</li><li>日报反映已收录索引，不等于全网完整统计。</li></ul></section>'''
     return page(title, body)
 
