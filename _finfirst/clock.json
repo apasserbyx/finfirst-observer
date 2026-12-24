@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "slot_beijing": "2026-12-24T07:00:00+08:00",
-  "requested_at": "2026-12-24T10:37:20+08:00",
-  "source": "dot_recovery"
+  "slot_beijing": "2026-12-24T12:00:00+08:00",
+  "requested_at": "2026-12-24T13:31:49+08:00",
+  "source": "dot_watchdog"
 }
