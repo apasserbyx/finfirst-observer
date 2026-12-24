@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "trigger": "push",
-  "kind": "external_backup",
+  "kind": "push",
   "cron": null,
-  "request_source": "dot_recovery",
+  "request_source": null,
   "slot_beijing": "2026-12-24T07:00:00+08:00",
-  "scan_started_at": "2026-12-24T10:37:38.365446+08:00",
-  "data_ready_at": "2026-12-24T10:38:39+08:00",
+  "scan_started_at": "2026-12-24T11:02:10.393402+08:00",
+  "data_ready_at": "2026-12-24T11:02:48+08:00",
   "status": "partial",
   "sources_succeeded": 64,
   "sources_attempted": 82,
-  "new_matches": 6,
-  "run_url": "https://github.com/apasserbyx/apasserbyx.github.io/actions/runs/51493102237"
+  "new_matches": 2,
+  "run_url": "https://github.com/apasserbyx/finfirst-observer/actions/runs/51496696727"
 }
