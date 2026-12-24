@@ -133,7 +133,7 @@ def page(title, page_body, index=False):
 <meta name="description" content="首创观察经济金融创新日报与历史索引"><title>{esc(title)} · 首创观察</title>
 <link rel="stylesheet" href="{css}?v=report-2"><link rel="icon" type="image/svg+xml" href="{home}favicon.svg"></head>
 <body><a class="skip" href="#report-main">跳到正文</a><header class="page-header"><div class="wrap header-flex"><a class="brand" href="{home}"><span class="mark" aria-hidden="true">Ｆ</span><span>首创观察<small>FINFIRST / 日报</small></span></a>
-<nav aria-label="日报导航"><a href="{home}">案例库</a><a href="{archive}">日报索引</a><a href="https://apasserbyx.github.io/">漫游实验室</a></nav></div></header>
+<nav aria-label="日报导航"><a href="{home}">案例库</a><a href="{archive}">日报索引</a><a href="https://apasserbyx.github.io/">个人博客</a></nav></div></header>
 <main class="wrap" id="report-main">{page_body}</main>
 <footer class="wrap footer"><p><strong>首创观察</strong> · 经济金融创新情报索引</p><p>资料用于研究参考，首创、全国首单等说法沿用来源口径，不等于独立核实或投资建议。</p><p class="print-help">按 Ctrl＋P（手机浏览器选择打印）可打印或另存 PDF；报告为网页，不是已生成的 PDF 或 Word 文件。</p><a href="{home}">返回案例库</a></footer>
 </body></html>'''

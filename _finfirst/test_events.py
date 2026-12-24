@@ -31,10 +31,12 @@ class Events(unittest.TestCase):
         f=index(rows);self.assertNotEqual(event_for(f,rows[0][7]),event_for(f,rows[1][7]))
     def test_new_actual_observation_and_rescan(self):
         a=row('https://example.invalid/a',day='2026-12-20')
-        f=index([a],seen={a[7]})
+        observed=datetime.fromisoformat('2026-12-23T12:04:17+08:00').isoformat()
+        f=build_event_index({},[a],quality([a]),{},{},{},{a[7]},NOW,observed_at={a[7]:observed})
         r=f['reports'][report_id(a[7])]
         self.assertEqual(r['published_date'],'2026-12-20')
         self.assertEqual(r['first_seen_date'],'2026-12-23')
+        self.assertEqual(r['first_seen_at'],observed)
         old=dict(f,rows=[a])
         nextf=index([a],old=old,seen={a[7]},now=datetime.fromisoformat('2026-12-24T09:00:00+08:00'))
         rr=nextf['reports'][report_id(a[7])]
