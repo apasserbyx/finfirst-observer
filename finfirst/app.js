@@ -2,7 +2,7 @@
 (() => {
  const $=id=>document.getElementById(id),rows=[],seen=new Set();
  if(!$('library')||!$('date-picker')||!$('report-detail-panel')||!$('event-panel')||!$('count')){if($('sync'))$('sync').textContent='网页版本已更新，请刷新页面。';return;}
- let view='all',limit=18,current=[],feed=null,feedState='loading',stars=new Set(),dateMode='today',dateBasis='publication',selectedDate='',selectedReport='',selectedEvent='',coverage=new Map(),deepScrolled=false;
+ let view='all',limit=18,current=[],feed=null,feedState='loading',stars=new Set(),dateMode='today',dateBasis='discovered',selectedDate='',selectedReport='',selectedEvent='',coverage=new Map(),deepScrolled=false;
  try{const old=JSON.parse(localStorage.getItem('stars')||'[]');if(Array.isArray(old))stars=new Set(old.filter(x=>typeof x==='string'));}catch{}
  const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;};
  const normalize=s=>String(s??'').replace(/[\s\u3000]+/g,'').toLowerCase();
@@ -25,7 +25,8 @@
  const day=(n=0)=>new Date(Date.now()+8*3600000-n*86400000).toISOString().slice(0,10);
  const shift=(d,n)=>new Date(Date.parse(d+'T00:00:00Z')+n*86400000).toISOString().slice(0,10);
  const pubDate=r=>r.info?.date_status==='confirmed'&&r.info?.date_kind==='publication'&&validDate(r.info?.publication_date)?r.info.publication_date:null;
- function seenDate(r){const i=r.info||{};if(i.first_seen_basis!=='observed')return null;if(validDate(i.first_seen_date))return i.first_seen_date;const s=i.first_seen_at;if(typeof s==='string'&&/T.*(?:Z|[+-]\d\d:\d\d)$/.test(s)){const n=Date.parse(s);if(Number.isFinite(n))return new Date(n+8*3600000).toISOString().slice(0,10);}return null;}
+ function seenAt(r){const i=r.info||{};if(i.first_seen_basis!=='observed')return null;const date=validDate(i.first_seen_date)?i.first_seen_date:null,s=i.first_seen_at;if(typeof s!=='string'||!/T.*(?:Z|[+-]\d\d:\d\d)$/.test(s)){return date?{date,label:date+'（时间未记录）',timed:false}:null;}const n=Date.parse(s);if(!Number.isFinite(n))return date?{date,label:date+'（时间未记录）',timed:false}:null;const t=new Date(n+8*3600000).toISOString().slice(0,16).replace('T',' ');return {date:t.slice(0,10),label:t,timed:true};}
+ const seenDate=r=>seenAt(r)?.date||null;
  const basisDate=r=>dateBasis==='discovered'?seenDate(r):pubDate(r),single=()=>['today','yesterday','single'].includes(dateMode);
  function dateMatches(r){const p=basisDate(r);return single()?p===selectedDate:dateMode==='week'?!!p&&p>=day(6)&&p<=day():dateMode==='unknown'?!p:true;}
  const contentType=r=>r.info?.policy_evidence&&['policy_document','policy_explainer','policy_related_report'].includes(r.info.content_type)?r.info.content_type:'case_report';
@@ -79,7 +80,7 @@
   if(r.claim)meta.append(el('span',r.claim,'case-tag'));
   if(contentType(r)!=='case_report')meta.append(el('span',contentLabel(r),'case-tag'));else if(r.domain)meta.append(el('span',r.domain));
   meta.append(el('span',r.source||'来源未知'),el('span',pubDate(r)?pubDate(r)+' 发布':'发布日期待核','case-date'));
-  if(dateBasis==='discovered'&&seenDate(r))meta.append(el('span','收录 '+seenDate(r),'case-date'));
+  if(dateBasis==='discovered'){const first=seenAt(r);meta.append(el('span',first?'收录 '+first.label+(first.timed?'（北京时间）':''):'收录时间待核','case-date'));}
   top.append(meta,starButton(r));box.append(top);
   const title=el('h3');title.append(external(r.title,url));box.append(title);
   box.append(el('p',r.summary||'暂无摘要，查看来源了解详情。',r.summary?'':'meta-note'));
@@ -154,7 +155,7 @@
   const a=el('a');const url=URL.createObjectURL(new Blob(['\uFEFF'+all.map(line=>line.map(cell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.href=url;a.download='首创观察.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
  });
  const params=new URLSearchParams(location.search),initialDate=params.get('date'),initialKind=params.get('kind');
- dateBasis=params.get('by')==='discovered'?'discovered':'publication';selectedReport=safeURL(params.get('report'))||'';selectedEvent=String(params.get('event')||'').slice(0,150);
+ dateBasis=params.get('by')==='publication'?'publication':'discovered';selectedReport=safeURL(params.get('report'))||'';selectedEvent=String(params.get('event')||'').slice(0,150);
  if(['policy','policy_document','policy_explainer','case_report'].includes(initialKind))$('content-type').value=initialKind;
  if(['all','week','unknown','today','yesterday'].includes(initialDate))setDate(initialDate,day(),false);else if(validDate(initialDate)&&initialDate<=day())setDate('single',initialDate,false);else setDate('today',day(),false);
  function applyFeed(f,origin){

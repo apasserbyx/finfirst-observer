@@ -49,6 +49,15 @@ def meaningful(text,title):
     if len(text)<30 or key(text).startswith(key(title)) or key(text)==key(title):return False
     if re.search(r'点击|登录|订阅|记者联系|版权所有|网站地图|首创的业务范围|实施机构和落地条件|关注试点地区|暂无|标题导读|自动收录|来源：.{0,10}网$|\.(?:pdf|ofd|docx?|xlsx?|zip)(?![a-zA-Z0-9])',text,re.I):return False
     return bool(re.search('[。；，,.!?：]',text))
+def source_excerpt(text,title):
+    text=clean(text)
+    if not meaningful(text,title) or not re.search('金融|财政|经济|银行|债券|贷款|融资|试点|首单|首笔|首个|首创|保险|投资|税|企业|政策',text):
+        return None
+    for sentence in re.split(r'(?<=[。！？!?；])',text):
+        sentence=sentence.strip()
+        if 20<=len(sentence)<=120:
+            return sentence
+    return None
 def legacy_quality(r):
     s=source_for(r[7]);q=link_status(r[7])
     return dict(link_status=q,summary_status='missing' if not meaningful(r[4],r[3]) else 'legacy',
@@ -159,12 +168,19 @@ def read(job):
         if name=='INDEX':
             index=PublicIndex(final,s);index.feed(content.decode(headers.get_content_charset() or 'utf8',errors='replace'))
             if not index.candidates:raise ValueError('no dated article links parsed')
-            return job,[(item,name,s) for item in index.items],None,index.candidates
+            items=[(item,name,s) for item in index.items]
+            mark_observed(items)
+            return job,items,None,index.candidates
         root=ET.fromstring(content)
         if root.find('channel') is None:raise ValueError('not an RSS feed')
         items=root.findall('.//item')
-        return job,[(item,name,s) for item in items],None,len(items)
+        result=[(item,name,s) for item in items]
+        mark_observed(result)
+        return job,result,None,len(items)
     except Exception:return job,[],'unavailable_or_unparseable',0
+def mark_observed(items):
+    stamp=datetime.now(TZ).isoformat()
+    for item,_,_ in items:item.set('_finfirstObservedAt',stamp)
 class PublicIndex(HTMLParser):
     # Use only a known index and dated article href; no pagination, no crawling links.
     def __init__(self,base,source):
@@ -211,31 +227,58 @@ def parse(item,name,s,now):
              publication_date=dt.date().isoformat() if explicit else None,reported_date=dt.date().isoformat(),
              date_evidence='来源自有RSS pubDate' if name=='RSS' and explicit else ('发布者栏目明示日期' if explicit else '聚合检索/URL推断日期，原文日期待核'),
              updated_date=None,content_type='case_report',policy_evidence=None)
-    if name=='RSS' and publisher==s and meaningful(desc,t):
-        desc=desc[:60].rstrip('，。； ')+'…' if len(desc)>60 else desc
-        q.update(summary_status='source_excerpt',evidence='来源自有 RSS 摘录；正文未核验')
+    excerpt=source_excerpt(desc,t) if name=='RSS' and publisher==s else None
+    if excerpt:
+        q.update(summary_status='source_excerpt',evidence='来源自有 RSS 完整短句摘录；正文未核验')
     else:desc=MISSING
-    return [cat,claim,dt.date().isoformat(),t,desc,'自动收录，首创范围待核实',source,link],q
+    item_observed=item.get('_finfirstObservedAt')
+    if item_observed:q['_observed_at']=item_observed
+    return [cat,claim,dt.date().isoformat(),t,excerpt or desc,'自动收录，首创范围待核实',source,link],q
 class Article(HTMLParser):
     def __init__(self):
-        super().__init__(convert_charrefs=True);self.title='';self.description='';self.parts=[];self.active=None;self.buf=[];self.published=[]
+        super().__init__(convert_charrefs=True);self.title='';self.description='';self.parts=[];self.active=None;self.buf=[];self.published=[];self.stack=[];self.jsonld=False;self.jsonbuf=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        classes=a.get('class','')+' '+a.get('id','')
+        blocked=bool(self.stack and self.stack[-1][1]) or tag in ('nav','header','footer','aside','form','button','iframe','noscript','svg') or bool(re.search(r'(^|[ _-])(nav|navigation|footer|header|sidebar|related|recommend|share|comment|advert|ads|breadcrumb)([ _-]|$)',classes,re.I))
         if tag=='meta' and (a.get('name','').lower()=='description' or a.get('property','').lower()=='og:description'):
             self.description=a.get('content','')
-        if tag=='meta' and any(a.get(k,'').lower() in ('article:published_time','datepublished','pubdate','publishdate','publish_date','publication_date','date','date.published') for k in ('property','name','itemprop')):
-            # Generic Date metadata is intentionally omitted below unless explicitly publication-related.
-            if a.get('name','').lower()!='date':self.published.append(a.get('content',''))
-        if tag in ('title','p'):
+        if tag=='meta' and any(a.get(k,'').lower() in ('article:published_time','og:published_time','datepublished','pubdate','pub_date','publishdate','publish_date','publication_date','published_time','date.published') for k in ('property','name','itemprop')):
+            self.published.append(a.get('content',''))
+        if tag=='time' and (a.get('itemprop','').lower()=='datepublished' or re.search(r'(^|[ _-])(?:pub(?:lication)?[-_ ]?date|publish[-_ ]?time|published)([ _-]|$)',classes,re.I)):
+            self.published.append(a.get('datetime',''))
+        if tag=='script' and a.get('type','').lower()=='application/ld+json':
+            self.jsonld=True;self.jsonbuf=[]
+        if tag not in ('meta','link','br','hr','img','input','source','area','wbr','embed','param'):self.stack.append((tag,blocked))
+        if tag in ('title','p') and not blocked:
             self.active=tag;self.buf=[]
     def handle_data(self,data):
         if self.active:self.buf.append(data)
+        if self.jsonld:self.jsonbuf.append(data)
     def handle_endtag(self,tag):
         if tag==self.active:
             s=clean(''.join(self.buf))
             if tag=='title':self.title=s
             elif s:self.parts.append(s)
             self.active=None
+        if tag=='script' and self.jsonld:
+            try:
+                def dates(value):
+                    if isinstance(value,dict):
+                        kind=value.get('@type',[])
+                        kinds={kind} if isinstance(kind,str) else set(kind) if isinstance(kind,list) else set()
+                        if kinds & {'Article','NewsArticle','Report','BlogPosting'} and isinstance(value.get('datePublished'),str):
+                            self.published.append(value['datePublished'])
+                        for child in value.values():dates(child)
+                    elif isinstance(value,list):
+                        for child in value:dates(child)
+                dates(json.loads(''.join(self.jsonbuf)))
+            except (ValueError,TypeError):
+                pass
+            self.jsonld=False;self.jsonbuf=[]
+        for i in range(len(self.stack)-1,-1,-1):
+            if self.stack[i][0]==tag:
+                self.stack=self.stack[:i];break
 def enrich(r,q,now):
     src=source_for(r[7])
     if not src:return r,q
@@ -257,7 +300,7 @@ def enrich(r,q,now):
         notice_line=next((x for x in document.parts[:24] if len(x)>=20 and re.search('现予印发|现印发给你们|请认真贯彻执行',x) and not re.search(r'\.(?:pdf|ofd|docx?)',x,re.I)),None) if src['category'] in ('中央机构','地方政府') else None
         if notice_line and not paragraphs:paragraphs=[notice_line]
         if not paragraphs or re.search('登录|访问受限|错误页面|验证码|请开启JavaScript',document.title):return r,q
-        excerpt=next((x for x in [document.description]+paragraphs[:6] if meaningful(x,r[3]) and re.search('金融|财政|经济|银行|债券|贷款|融资|试点|首单|首笔|首个|首创|保险|投资|税|企业|政策',x)),None)
+        excerpt=next((value for x in paragraphs[:12]+[document.description] if (value:=source_excerpt(x,r[3]))),None)
         q.update(link_status='direct_verified',checked_at=now.isoformat(),source_category=src['category'],evidence='来源网页标题与正文段落核对成功')
         pubdays={exact_day(v[:10]) for v in document.published if exact_day(v[:10])}
         if len(pubdays)==1 and q.get('date_status')!='confirmed':
@@ -270,8 +313,8 @@ def enrich(r,q,now):
             q.update(content_type='policy_explainer',policy_evidence='官方页面标题明示政策解读/说明')
         if excerpt and q['summary_status']!='legacy':
             # short attributed excerpt, never pretend to produce a synthesized summary
-            r=list(r);r[4]=excerpt[:56].rstrip('，。； ')+('…' if len(excerpt)>56 else '')
-            q.update(summary_status='source_excerpt',evidence='来源网页短摘录；首创口径未独立认定')
+            r=list(r);r[4]=excerpt
+            q.update(summary_status='source_excerpt',evidence='来源网页完整短句摘录；首创口径未独立认定')
         return r,q
     except Exception:return r,q
 def merge(old,found,now):
@@ -372,7 +415,7 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--file',type=Path,default=FILE);ap.add_argument('--migrate-only',action='store_true');ap.add_argument('--quick',action='store_true');args=ap.parse_args()
     now=datetime.now(TZ);file=args.file
     old=json.loads(file.read_text(encoding='utf8')) if file.exists() else {}
-    found=[];ok=0;scanned=0;failures=0;observed_urls=set();seed_history=historical_seed_urls()
+    found=[];ok=0;scanned=0;failures=0;observed_urls=set();observed_at={};seed_history=historical_seed_urls()
     schedule=list(jobs())
     detail_jobs=[('detail','DETAIL',src) for src in SOURCE_REGISTRY]
     health=initialize_health(schedule+detail_jobs,old.get('health',{}),active=not args.migrate_only)
@@ -394,6 +437,8 @@ def main():
                 if record:
                     found.append(record);observed_urls.add(record[0][7]);source_job.append(channel_for(job)['id']);matches+=1
                     row,quality=record
+                    stamp=quality.pop('_observed_at',None)
+                    if stamp and (row[7] not in observed_at or stamp<observed_at[row[7]]):observed_at[row[7]]=stamp
                     if row[7] not in known_urls and row[7] not in new_seen:
                         new_seen.add(row[7]);new_matches+=1
             record_channel(health[channel_for(job)['id']],now,not error,candidate_count,matches)
@@ -457,7 +502,7 @@ def main():
     result=dict(old,schema_version=5,rows=rows,quality=quality,aliases=aliases,alias_provenance=alias_provenance,related=related,sources=sources_from_health(health),health=dict(as_of=now.isoformat() if not args.migrate_only else old.get('health',{}).get('as_of'),channels=list(health.values())))
     review_file=BASE/'event_review.json'
     review=json.loads(review_file.read_text(encoding='utf8')) if review_file.exists() else {}
-    result.update(build_event_index(old,rows,quality,aliases,related,review,observed_urls-seed_history if not args.migrate_only else set(),now,record_memberships=bool(not args.migrate_only and ok and scanned)))
+    result.update(build_event_index(old,rows,quality,aliases,related,review,observed_urls-seed_history if not args.migrate_only else set(),now,record_memberships=bool(not args.migrate_only and ok and scanned),observed_at=observed_at))
     if not args.migrate_only:
         total=group_channels(list(health.values()))
         result['scan']=dict(status='failed' if not ok else 'partial' if total['failed'] else 'ok',attempted_at=now.isoformat(),attempted=total['attempted'],succeeded=total['succeeded'],failed=total['failed'],items=scanned,matched=matched_auto,new_matches=len(new_seen),reviewed_seeded=len(found)-matched_auto,verified=sum(c['verified'] for c in health.values() if c['transport']=='DETAIL'))

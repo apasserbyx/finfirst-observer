@@ -30,6 +30,19 @@ class Intake(unittest.TestCase):
         r,q=parse(item(link='https://www.chinanews.com.cn/cj/a'),'RSS',rss,NOW)
         self.assertEqual(q['summary_status'],'source_excerpt')
         self.assertNotEqual(q['link_status'],'direct_verified')
+    def test_summary_keeps_complete_source_sentence(self):
+        source=source_for('https://www.chinanews.com.cn/cj/a')
+        description='金融机构面向产业客户发放绿色贷款，用于符合条件项目的融资需求。相关业务已经完成实际放款并进入运营。'
+        r,q=parse(item(link='https://www.chinanews.com.cn/cj/a',description=description),'RSS',source,NOW)
+        self.assertEqual(r[4],'金融机构面向产业客户发放绿色贷款，用于符合条件项目的融资需求。')
+        self.assertEqual(q['summary_status'],'source_excerpt')
+    def test_collection_time_is_attached_to_observed_feed_item(self):
+        source_item=item()
+        mark_observed([(source_item,'Google',None)])
+        _,q=parse(source_item,'Google',None,NOW)
+        stamp=datetime.fromisoformat(q['_observed_at'])
+        self.assertIsNotNone(stamp.tzinfo)
+        self.assertEqual(stamp.utcoffset(),NOW.utcoffset())
     def test_old_no_regression(self):
         r,q=parse(item(),'Google',None,NOW)
         r[4]='政府和银行联合开展创新项目；通过专项金融机制提供支持。'
@@ -48,6 +61,23 @@ class Intake(unittest.TestCase):
         good='<html><title>'+T+' - 证券时报</title><p>本地银行已向产业客户实际发放绿色贷款，项目融资额度与资金用途由项目方依照公开材料披露。银行表示将继续支持科创企业。</p></html>'
         with patch('collect.get_public',return_value=(good.encode(),r[7],h)):
             _,status=enrich(r,q.copy(),NOW);self.assertEqual(status['link_status'],'direct_verified');self.assertEqual(status['summary_status'],'source_excerpt')
+    def test_enrich_uses_article_metadata_and_complete_body_sentence(self):
+        r,q=parse(item(),'Google',None,NOW)
+        class Headers(dict):
+            def get_content_charset(self):return 'utf-8'
+        h=Headers({'Content-Type':'text/html'})
+        body=('<html><head><title>'+T+' - 证券时报</title><script type="application/ld+json">'
+              '{"@type":"NewsArticle","datePublished":"2026-12-22T09:30:00+08:00"}'
+              '</script></head><body><nav><p>金融市场相关导航文本不应成为正文摘要内容。</p></nav>'
+              '<article><p>本地银行已向产业客户实际发放绿色贷款，项目融资额度与资金用途由项目方依照公开材料披露。'
+              '银行表示将继续支持科创企业。</p></article></body></html>')
+        with patch('collect.get_public',return_value=(body.encode(),r[7],h)):
+            result,status=enrich(r,q.copy(),NOW)
+        self.assertEqual(result[2],'2026-12-22')
+        self.assertEqual(status['publication_date'],'2026-12-22')
+        self.assertTrue(result[4].endswith('。'))
+        self.assertNotIn('银行表示将继续支持科创企业',result[4])
+        self.assertNotIn('导航',result[4])
     def test_legacy_missing(self):
         r,q=parse(item(),'Google',None,NOW)
         r[4]='标题导读 · 金融领域全国首单报道，关注首创的业务范围、实施机构和落地条件。'

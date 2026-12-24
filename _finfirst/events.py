@@ -37,7 +37,7 @@ def resolved_alias(url,aliases,eligible):
         trail.add(url);url=aliases[url]
     return url if url in eligible else None
 
-def build_event_index(old,rows,quality,aliases,related,review,observed_urls,now,record_memberships=False):
+def build_event_index(old,rows,quality,aliases,related,review,observed_urls,now,record_memberships=False,observed_at=None):
     """Return new event-index fields and per-row enrichments without touching data dates.
     The caller supplies URLs that were genuinely observed in this collection run.
     Never turn a historical row or human-only reviewed source into today's discovery.
@@ -108,7 +108,8 @@ def build_event_index(old,rows,quality,aliases,related,review,observed_urls,now,
         q=quality.get(u,context_quality.get(u,{}))
         oldrep=old_url_map.get(u,{})
         first=known_first_seen(oldrep,old_q.get(u,{}))
-        if first is None and u in rowmap and u not in old_urls and u in observed_urls and nowiso:first=nowiso
+        if first is None and u in rowmap and u not in old_urls and u in observed_urls and nowiso:
+            first=valid_time((observed_at or {}).get(u)) or nowiso
         role=review_info.get('role')
         if role not in ROLES:
             role='aggregator' if u in alias_targets or q.get('link_status')=='aggregator' else ('official_origin' if u in contextmap and q.get('content_type')=='policy_document' else 'publisher' if u in contextmap else 'unreviewed')
