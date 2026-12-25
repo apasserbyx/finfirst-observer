@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T08:43:42.792759+08:00",
+  "generated_at": "2026-12-25T13:24:10.280568+08:00",
   "records": {
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcnNTdFhqZlFZdmM1dW1uVnEyUDVQLVNIWVNCc1VKamhwUElJWlVMWTBWbVBpeEZMU1ZlWFdZeWdLT3dYcTZjUlJXQkJ4d2hsdEFRc0JER0JyU0tT?oc=5": {
       "last_attempt_at": "2026-12-23T15:41:29.618006+08:00",
@@ -361,20 +361,44 @@
       "reason_code": "no_candidate",
       "status": "not_found",
       "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GMVI1OTQ1UHVfNGsxWXRHeHpzSUJYdHBaZ3J0NGFlMndWdE9KYi0zSEJIeGpjam5fYUNncDdVS2FoNlhnSnZuc2w2NEdMaHZnVjNpYUcyWk9RajZnZzgzMw?oc=5": {
+      "last_attempt_at": "2026-12-25T13:24:00.125171+08:00",
+      "checked_at": "2026-12-25T13:24:05.647660+08:00",
+      "attempt_status": "unavailable",
+      "reason_code": "technical_error",
+      "status": "unavailable",
+      "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01WFpON3h0Nm5uLTdhQnd1OEh6dUtyamM2ZVZtMDdHbGlDSElIRktGajhUTXB2bmp4bzBocUFaRnBxOEVTRlpZZW5XYmU?oc=5": {
+      "last_attempt_at": "2026-12-25T13:24:05.647680+08:00",
+      "checked_at": "2026-12-25T13:24:09.697271+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKcHFWM3lmZV9mcld2WGtsWHRHR2YwSVgtRzJDcHd0VER0TlVKT3cxMWRhUVFDalBwTGxxekJ2NHVzVG5rSXBLUUJRUnU?oc=5": {
+      "last_attempt_at": "2026-12-25T13:24:09.697289+08:00",
+      "checked_at": "2026-12-25T13:24:10.280494+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
     }
   },
   "stats": {
     "deferred": 0,
-    "indexed": 126,
-    "existing_direct": 22,
-    "eligible": 48,
+    "indexed": 130,
+    "existing_direct": 24,
+    "eligible": 50,
     "unsupported": 56,
-    "attempted": 2,
+    "attempted": 3,
     "new_verified": 0,
     "not_found": 2,
     "ambiguous": 0,
-    "unavailable": 0,
+    "unavailable": 1,
     "verified": 0,
-    "status": "completed"
+    "status": "partial"
   }
 }
