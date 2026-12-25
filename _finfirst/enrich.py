@@ -3,7 +3,7 @@
 This task is deliberately independent of the collector: it never rewrites feed.json,
 creates new case/event claims, or treats extracting a paragraph as a new real-world event.
 """
-import argparse, json, re, os
+import argparse, json, re, os, hashlib, unicodedata
 from datetime import datetime, timedelta
 from pathlib import Path
 from html.parser import HTMLParser
@@ -222,7 +222,19 @@ def fetch_article(row,q,src,feed,on_http=None):
             raise ValueError('no_public_body')
         doc.parts=fallback.parts
         if WALL.search(' '.join(doc.parts[:25])):raise ValueError('restricted_page')
+    doc.content_complete_candidate=len(content)<1000000 and len(doc.parts)<90 and all(len(p)<5000 for p in doc.parts)
     return doc,final
+
+def content_identity(doc):
+    """Exact long verified paragraph content only, never a title/summary fingerprint."""
+    if not getattr(doc,'content_complete_candidate',False):return None
+    parts=[re.sub(r'\s+','',unicodedata.normalize('NFC',p)).strip()
+           for p in doc.parts if isinstance(p,str) and not NOISE_P.search(p)]
+    parts=[p for p in parts if p]
+    if len({p for p in parts if len(p)>=40})<3 or sum(len(p) for p in parts)<500 or sum(bool(BODY_HINT.search(p)) for p in parts)<2:return None
+    text='\n'.join(parts)
+    return dict(version=1,sha256=hashlib.sha256(text.encode('utf8')).hexdigest(),
+                chars=sum(len(p) for p in parts),paragraphs=len(parts))
 
 def formal_document_identity(doc,row,q,src):
     if src.get('category') not in ('中央机构','地方政府') or q.get('content_type')!='policy_document':return None
@@ -270,6 +282,10 @@ def attempt(row,q,src,feed,old,now,extractor=None,clock=None):
     try:
         doc,final=fetch_article(row,q,src,feed,on_http=lambda:base.update(last_http_success_at=clock().isoformat()))
         base.update(last_read_at=clock().isoformat(),read_verified_final_url=final,body_chars=sum(len(norm(p)) for p in doc.parts),article_type='publisher_article')
+        body_identity=content_identity(doc)
+        # A verified changed/short read cannot keep asserting old exact-body
+        # identity. Existing extracted facts remain under their prior policy.
+        if existing.get('content_identity') != body_identity:base.pop('content_identity',None)
         if extractor is None:
             from auto_detail import extract_detail
             extractor=extract_detail
@@ -291,6 +307,9 @@ def attempt(row,q,src,feed,old,now,extractor=None,clock=None):
         base.update(detail,link_status='direct_verified',source_category=src['category'],content_type=q.get('content_type','case_report'),checked_at=completed_at,last_success_at=completed_at,first_detail_at=first,
                     detail_updated_at=completed_at if changed else existing.get('detail_updated_at',first),
                     attempt_status='ok',consecutive_failures=0,last_error_code=None,verified_final_url=final)
+        # Hash only the verified long body; no source text is added to the archive.
+        if body_identity:base['content_identity']=body_identity
+        else:base.pop('content_identity',None)
         identity=formal_document_identity(doc,row,q,src)
         # Alternatively accept the pure extractor's explicitly labelled header,
         # only when the known official source matches the stated issuer. No title/body inference.

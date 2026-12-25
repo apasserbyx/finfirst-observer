@@ -1,0 +1,24 @@
+name: FinFirst collections browser QA (isolated)
+on:
+  push:
+    branches: [qa/collections-20261225]
+permissions:
+  contents: read
+jobs:
+  qa:
+    if: github.ref == 'refs/heads/qa/collections-20261225'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+      - name: Offline regression and existing archive contracts
+        run: |
+          python3 -m unittest discover -s _finfirst -p 'test*.py'
+          python3 _finfirst/validate_events.py finfirst/feed.json
+          python3 _finfirst/verify_details.py finfirst/details.json finfirst/feed.json
+          python3 _finfirst/verify_coverage.py
+          python3 _finfirst/verify_reports.py finfirst/reports finfirst/feed.json
+          python3 _finfirst/collections_view.py
+          node --check finfirst/app.js
+      - name: Real Chrome browser verification (no deployment or external collection)
+        run: python3 _finfirst/verify_collections_browser.py

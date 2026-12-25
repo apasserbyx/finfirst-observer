@@ -50,3 +50,17 @@ select{font-size:12px;padding:6px 8px;border:1px solid #ccc;border-radius:0;back
 footer{border-top:1px solid var(--rule);display:flex;align-items:flex-start;justify-content:space-between;gap:26px;font-size:12px;color:#666;padding:30px 0 40px;margin-top:40px}.foot-links{display:flex;flex-wrap:wrap;gap:14px;white-space:nowrap}footer strong{font-family:var(--mono);font-size:12px;color:#333}footer p{max-width:650px;margin:6px 0 0}
 @media(max-width:680px){.masthead{height:64px;gap:10px}.logo{font-size:17px}.masthead nav{gap:11px;font-size:11px}.masthead nav a,.masthead nav button{padding:8px 0}.intro{padding:25px 0 22px;gap:17px}.intro h1{font-size:41px}.intro-description{font-size:14px;margin-top:10px}.intro-aside{width:100%;display:flex;align-items:flex-start;flex-direction:column}.daily-link{flex-direction:row;gap:8px;align-items:center}.reading-head h2{font-size:19px}.tabs button{padding:6px 9px}.filter-line{gap:6px;margin-top:10px}.date-basis{border:0;padding:0}.date-presets{gap:1px}.date-selection{gap:5px}.date-selection input{max-width:136px}.date-basis button,.date-presets button,.topic-btn{padding:7px 8px;min-height:36px}.date-selection button{min-height:36px;min-width:33px}.case{padding:17px 0}.case h3{font-size:19px}.case p{font-size:14px}.case .case-actions{gap:12px}.star{padding:7px 5px}.meta-group{gap:6px}.case-date{font-size:11px}.linked-panel{padding:13px}.foot-links{white-space:normal}footer{flex-direction:column;gap:15px}.compact-options label{gap:4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a,button{transition:none}}
+
+/* Source collections: black-and-white, simple native disclosures. */
+.collection-disclosure{margin-top:15px;border:1px solid var(--rule);padding:0 13px}
+.collection-disclosure>summary,.collection>summary{cursor:pointer;line-height:1.55;padding:12px 0;font-size:14px;font-weight:650;overflow-wrap:anywhere}
+.collection-disclosure>summary:hover,.collection>summary:hover{color:#444}
+.collection-disclosure[open]>summary{border-bottom:1px solid var(--rule)}
+.collection-sources{padding:0 0 2px;overflow-wrap:anywhere}
+.collection-sources .related-source{padding:11px 0}
+.collection-sources .related-source small{font-size:12px;color:var(--muted)}
+.collection-sources .related-source a{font-size:14px}
+.collection{padding:4px 0 9px}
+.collection .case-tag{white-space:normal}
+.noscript a{font-weight:600}
+@media(max-width:680px){.collection-disclosure{padding:0 10px}.collection-disclosure>summary,.collection>summary{padding:12px 0;min-height:44px}.collection-sources .related-source a{font-size:14px}}

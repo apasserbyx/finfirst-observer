@@ -27,6 +27,8 @@ jobs:
           python3 _finfirst/verify_details.py finfirst/details.json finfirst/feed.json
           python3 _finfirst/verify_coverage.py
           python3 _finfirst/verify_reports.py finfirst/reports finfirst/feed.json
+      - name: Build reader collections from the validated snapshot
+        run: python3 _finfirst/collections_view.py
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload only the reader site's public files
