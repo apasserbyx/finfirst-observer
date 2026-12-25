@@ -78,7 +78,7 @@
  function updateURL(){
   try{const u=new URL(location.href);u.searchParams.set('date',dateMode==='single'?selectedDate:dateMode);
    const type=$('content-type').value;type?u.searchParams.set('kind',type):u.searchParams.delete('kind');
-   dateBasis==='discovered'?u.searchParams.set('by','discovered'):u.searchParams.delete('by');
+   u.searchParams.set('by',dateBasis);
    selectedReport?u.searchParams.set('report',selectedReport):u.searchParams.delete('report');selectedEvent?u.searchParams.set('event',selectedEvent):u.searchParams.delete('event');history.replaceState(null,'',u.href);
   }catch{}
  }

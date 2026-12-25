@@ -113,10 +113,14 @@ def main():
         if any(m.get('published_date') for g in packet['groups'] for m in g['members']):
             g=next(g for g in packet['groups'] if any(m.get('published_date') and m['published_date'] for m in g['members']))
             d=next(m['published_date'] for m in g['members'] if m.get('published_date'))
-            driver.go(url+'?date='+d);driver.ready()
+            driver.go(url+'?date='+d+'&by=publication');driver.ready()
             while driver.js("return !document.querySelector('#load-more').hidden"):driver.click('#load-more')
             assert driver.count('#list [data-collection-id="'+g['id']+'"]')==1
-            print('PASS member publication date filter',flush=True)
+            assert driver.js("return new URL(location.href).searchParams.get('by')==='publication'")
+            driver.go(driver.js("return location.href"));driver.ready()
+            while driver.js("return !document.querySelector('#load-more').hidden"):driver.click('#load-more')
+            assert driver.count('#list [data-collection-id="'+g['id']+'"]')==1
+            print('PASS member publication date filter and reloadable date URL',flush=True)
         logs=driver.req('POST','/se/log',{'type':'browser'})
         errors=[x for x in logs if x.get('level')=='SEVERE' and 'Uncaught' in x.get('message','')]
         assert not errors,errors
