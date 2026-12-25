@@ -64,3 +64,5 @@ footer{border-top:1px solid var(--rule);display:flex;align-items:flex-start;just
 .collection .case-tag{white-space:normal}
 .noscript a{font-weight:600}
 @media(max-width:680px){.collection-disclosure{padding:0 10px}.collection-disclosure>summary,.collection>summary{padding:12px 0;min-height:44px}.collection-sources .related-source a{font-size:14px}}
+
+.collection-archive-link{display:inline-block;font-size:13px;font-weight:650;margin-top:8px;padding:4px 0}.collection-archive-link:focus-visible{outline-offset:3px}

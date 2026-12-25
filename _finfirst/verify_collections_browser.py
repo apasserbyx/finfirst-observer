@@ -126,7 +126,9 @@ def main():
         assert not errors,errors
         driver.close();driver=Driver(base,True);driver.viewport(320,740)
         driver.go(url)
-        driver.native_click('noscript a[href="./collections.html"]')
+        assert driver.text('#sync')=='正在加载报道…','JavaScript disabling not confirmed'
+        assert driver.js("return document.querySelector('.collection-archive-link').href===arguments[0]+'collections.html'",url)
+        driver.native_click('.collection-archive-link')
         wait(lambda:driver.count('details.collection')==len(packet['groups']))
         driver.native_click('details.collection summary')
         assert driver.js("return document.querySelector('details.collection').open")
