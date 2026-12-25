@@ -42,6 +42,10 @@ class Driver:
     def viewport(self,w,h):self.req('POST','/goog/cdp/execute',dict(cmd='Emulation.setDeviceMetricsOverride',params=dict(width=w,height=h,deviceScaleFactor=1,mobile=False)))
     def click(self,selector):self.js("const e=document.querySelector(arguments[0]);if(!e)throw Error('missing '+arguments[0]);e.click()",selector)
     def native_click(self,selector):
+        # The production page uses smooth scrolling; scroll to the target
+        # explicitly and wait for its hit-test before the real pointer click.
+        self.js("document.querySelector(arguments[0])?.scrollIntoView({block:'center',behavior:'instant'})",selector)
+        wait(lambda:self.js("const e=document.querySelector(arguments[0]);if(!e)return false;const r=e.getBoundingClientRect();const hit=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return hit===e||e.contains(hit)",selector))
         result=self.req('POST','/element',dict(using='css selector',value=selector))
         self.req('POST','/element/'+result['element-6066-11e4-a52e-4f735466cecf']+'/click',{})
     def fill(self,selector,value):self.js("const e=document.querySelector(arguments[0]);e.value=arguments[1];e.dispatchEvent(new Event('input',{bubbles:true}));",selector,value)
