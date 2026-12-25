@@ -77,3 +77,18 @@ python3 _finfirst/verify_reports.py finfirst/reports finfirst/feed.json
 - 首次导入时 `_finfirst/rollout.json` 的 `collection_enabled` 为 false，旧站仍负责采集。待本仓 Settings → Pages → Build and deployment → Source 选择 GitHub Actions，先验证冻结快照的独立读者站；再按迁移交接流程停止旧站采集、把该字段设为 true。
 - 根目录 `README.md` 的操作步骤为本仓维护指引。`.github/workflows/pages.yml` 只上传 `finfirst/`，不会公开整个仓库的文件目录。采集成功提交或保存故障状态后显式调用 Pages 工作流，不依赖机器人提交再次触发 Pages。
 - `_finfirst/clock.json` 是可选外部补采请求。仅在本班尚无有效扫描且无未完成运行时更新同一班一次；本仓保护门再检查当前北京时间班次。这不是包含权限或令牌的文件。历史最近运行和基准链接保留原仓记录，不改写成新仓的假记录。
+
+## 报道合集（只读展示层）
+
+Pages 构建时运行 `python3 _finfirst/collections_view.py`，从已校验的
+`feed.json`、`coverage.json`、`details.json` 生成 `collections.json`
+和无需 JavaScript 的 `collections.html`；不改源记录、事件、首次收录、
+日报、原有收藏或扫描时段。相同原文/明确别名、已明确关联的事件、核验
+过的发布者入口、正式文件身份及完整长正文的精确 SHA-256 可组成已核
+关联合集。正文指纹只有在原文标题核对、充分正文候选段检查成功时保存，
+不单独凭标题或摘要认定同一篇报道；指纹变化时不维持旧的同文断言。
+同标题但无法确认正文或事件关系的条目仅置入“同标题·待核合集”供浏览，
+不改各自事件 ID，不计为独立互证。已明确不同的事件不得跨组归并。
+主列表一组一张卡；点击展开保留全部安全 HTTPS 出处、每条实际发布日期
+与收录日、角色及原文链接。出处数量不是可靠性分或独立报道数量。
+搜索、日期、收藏按组内任一成员命中；导出保留逐条匹配链接。

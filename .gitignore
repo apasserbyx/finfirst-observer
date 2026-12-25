@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .env
 .env.*
+
+# Generated during Pages deployment from the exact validated snapshot.
+finfirst/collections.json
+finfirst/collections.html
