@@ -4,12 +4,12 @@
   "kind": "external_backup",
   "cron": null,
   "request_source": "dot_watchdog",
-  "slot_beijing": "2026-12-26T07:00:00+08:00",
-  "scan_started_at": "2026-12-26T08:43:34.017434+08:00",
-  "data_ready_at": "2026-12-26T08:44:30+08:00",
+  "slot_beijing": "2026-12-26T12:00:00+08:00",
+  "scan_started_at": "2026-12-26T13:43:08.639791+08:00",
+  "data_ready_at": "2026-12-26T13:43:56+08:00",
   "status": "partial",
   "sources_succeeded": 64,
   "sources_attempted": 83,
-  "new_matches": 4,
-  "run_url": "https://github.com/apasserbyx/finfirst-observer/actions/runs/51872574021"
+  "new_matches": 3,
+  "run_url": "https://github.com/apasserbyx/finfirst-observer/actions/runs/51904530473"
 }
