@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:20:43.698603+08:00",
+  "generated_at": "2026-12-26T08:44:23.959398+08:00",
   "records": {
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcnNTdFhqZlFZdmM1dW1uVnEyUDVQLVNIWVNCc1VKamhwUElJWlVMWTBWbVBpeEZMU1ZlWFdZeWdLT3dYcTZjUlJXQkJ4d2hsdEFRc0JER0JyU0tT?oc=5": {
       "last_attempt_at": "2026-12-25T19:20:22.584528+08:00",
@@ -11,28 +11,28 @@
       "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSXBpQWRQTWtXdnZpTW9ORUdSUVRMNmJGZy1MV3MwSEtJUUdUenNRSnRBU0NPb1NtQk5VU3JQelpUQXY5azlQNlFCaHZhSl84UW13TnlXN21uNG1USWhPdm1Ibw?oc=5": {
-      "last_attempt_at": "2026-12-23T15:41:32.040518+08:00",
-      "checked_at": "2026-12-23T15:41:34.159640+08:00",
+      "last_attempt_at": "2026-12-26T08:43:57.597467+08:00",
+      "checked_at": "2026-12-26T08:44:01.663695+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ELTdFUGpBS3p3OUZCZzc1QmRzNVdoRkgtT2loRW1mUTNpUm5WenRLcmdmSERfYnd0TU5XamZuc2hUQ3hjNkZqbXlkT3NhMnhBNzd3Y1cwbFB0LXR0RjBzSFcwQ1FMZWdTVUhraWNhYjNVd1VwaGhMUWNRTmREeUE?oc=5": {
-      "last_attempt_at": "2026-12-23T15:41:34.159667+08:00",
-      "checked_at": "2026-12-23T15:41:35.029517+08:00",
+      "last_attempt_at": "2026-12-26T08:44:16.759381+08:00",
+      "checked_at": "2026-12-26T08:44:17.741432+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mQXh0TWVQc2poRnktcTZXRS1HY2daVW1uX3V6TjJJTDZmTEtDRlBWeUJWUWZFX0R0WnRyS2F1OXhsZlFhUUlqR2ZB?oc=5": {
-      "last_attempt_at": "2026-12-23T15:41:35.029543+08:00",
-      "checked_at": "2026-12-23T15:41:42.573523+08:00",
+      "last_attempt_at": "2026-12-26T08:44:01.663724+08:00",
+      "checked_at": "2026-12-26T08:44:06.682290+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oYWVjbmNzSDR2MlJNUVJVYjBkNkJuUU5FV1BXZlVsdEwtcU16TFYzZ1ExRVJxUTJ1dnNMME1aRzFBbjEtNzhXMGJnQk8?oc=5": {
       "last_attempt_at": "2026-12-23T15:41:42.573547+08:00",
@@ -43,20 +43,20 @@
       "consecutive_failures": 1
     },
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KbmZIbnFuSk45MjdzUG9zc1pmRy1ya0R2a1NkSVl6RG1pWDZWSGtNWHlkeXFPUUZhZ1RhdHZvREVzVzlwblEwV1VhNmwzdHBRUlV1aURKNkEzb25DYndiaA?oc=5": {
-      "last_attempt_at": "2026-12-23T15:41:46.217381+08:00",
-      "checked_at": "2026-12-23T15:41:51.766394+08:00",
+      "last_attempt_at": "2026-12-26T08:44:07.899639+08:00",
+      "checked_at": "2026-12-26T08:44:12.169018+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZVJDaHhUazhpV2NRR3lFUkd0TjQ1STFIQ2tNOEh0dU9uZFBKMUpaaVJhZFhmQ2dJNzFFVkJSbWZqLWhuX0J0OEhKOWxHVmNwTEgzWnprVmI5bXJOYTl4cWdPR1RyVjhESk8yb0h6VFRpX1J5YjJyc3g2QzBUSmlFcFF1bV9EYVpXdkgyTw?oc=5": {
-      "last_attempt_at": "2026-12-23T15:41:51.766421+08:00",
-      "checked_at": "2026-12-23T15:41:57.502630+08:00",
+      "last_attempt_at": "2026-12-26T08:44:12.169044+08:00",
+      "checked_at": "2026-12-26T08:44:16.759356+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://jr.jl.gov.cn/jrzx/sbdt/202612/t20261221_3696714.html": {
       "last_attempt_at": "2026-12-25T19:20:26.342822+08:00",
@@ -99,12 +99,12 @@
       "consecutive_failures": 1
     },
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nZS1NQjVXU0xSVzZ4OHNCbWQ5OXBVLVppSlB4VjRpNG0yTkJ6bURHSzY4S2pzNUg0YmtVM0w3TVhnTW5kUjJnUE9WOXpqckRsWWY1T3E4QzA2bzlTOGJMa0h3?oc=5": {
-      "last_attempt_at": "2026-12-23T15:44:21.682547+08:00",
-      "checked_at": "2026-12-23T15:44:22.787209+08:00",
+      "last_attempt_at": "2026-12-26T08:44:06.682317+08:00",
+      "checked_at": "2026-12-26T08:44:07.899617+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKdjdoTVpBbEhTMDhFTTh6NjZjUkNUaWE4OGdrX1dFMi1JOFRKdkxmd1d6bDJtSTFxOGZQSXdpb2dBOS1reVQxalE5aTVvSUhJUXJsdkhPZ25QcjdNR3R0ZmpaUF9Nak1BS1pVWXFVYw?oc=5": {
       "last_attempt_at": "2026-12-25T19:20:34.279235+08:00",
@@ -131,20 +131,20 @@
       "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWTlWNUZuT0JuRWdyTWRHR05oRFY4ZUthZ3FiT09XRHk3Q0xiLVd2NlRyMjY5alBLUzJNc3REd1k0ZUFVUGt5WWh2OWdDU241WDIwWHpLT2plU0RyVFRLOTgyMA?oc=5": {
-      "last_attempt_at": "2026-12-23T15:44:32.641448+08:00",
-      "checked_at": "2026-12-23T15:44:37.255195+08:00",
+      "last_attempt_at": "2026-12-26T08:44:22.719304+08:00",
+      "checked_at": "2026-12-26T08:44:23.309609+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96STIybFBrRExDNXBnQjA1d3RYdGV5ajJNTG9sQlhZTnItNFpsa3JKSHc4blUyNGEwLVkyUmd2aXNOTFplellvRmxn?oc=5": {
-      "last_attempt_at": "2026-12-23T19:52:51.592239+08:00",
-      "checked_at": "2026-12-23T19:52:58.181629+08:00",
+      "last_attempt_at": "2026-12-26T08:44:23.309631+08:00",
+      "checked_at": "2026-12-26T08:44:23.959302+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BZ0tvRVcxQWJUMFpEX1pLTkxOODI3R3NkV2tYMDlYODZtQTdjZUVBR3VBR0hrZlhrUTVHeWRXRFNkdm5qSzBEZDlnWko?oc=5": {
       "last_attempt_at": "2026-12-23T19:52:58.181650+08:00",
@@ -385,20 +385,36 @@
       "reason_code": "no_candidate",
       "status": "not_found",
       "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKV1VISzFqdmZneTdoNUtPQjJieVBXR0VmbC1Pa29IOU95UzFQc3NaX0gxTnExdU96V0txZC1xaEt1Z3l3YmNzQVk3Wm5iSm9uT1R3aHpDVlh1RVU1MW12SQ?oc=5": {
+      "last_attempt_at": "2026-12-26T08:44:17.741456+08:00",
+      "checked_at": "2026-12-26T08:44:18.593791+08:00",
+      "attempt_status": "unavailable",
+      "reason_code": "technical_error",
+      "status": "unavailable",
+      "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0ZnlPNkJCVENxTjVZV3RlTWNiZkJ3Qi1fYTMyTXdEQkpPdE9KWVowOE9HY3J1NlAzVmFUb2JNQ2dITms0aDRHUVBaUHY?oc=5": {
+      "last_attempt_at": "2026-12-26T08:44:18.593813+08:00",
+      "checked_at": "2026-12-26T08:44:22.719279+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
     }
   },
   "stats": {
-    "deferred": 2,
-    "indexed": 133,
+    "deferred": 0,
+    "indexed": 137,
     "existing_direct": 25,
-    "eligible": 51,
-    "unsupported": 57,
-    "attempted": 8,
+    "eligible": 52,
+    "unsupported": 60,
+    "attempted": 10,
     "new_verified": 0,
-    "not_found": 8,
+    "not_found": 9,
     "ambiguous": 0,
-    "unavailable": 0,
+    "unavailable": 1,
     "verified": 0,
-    "status": "budget_deferred"
+    "status": "partial"
   }
 }
