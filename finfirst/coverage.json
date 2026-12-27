@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T18:50:20.463852+08:00",
+  "generated_at": "2026-12-27T08:43:58.157729+08:00",
   "records": {
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcnNTdFhqZlFZdmM1dW1uVnEyUDVQLVNIWVNCc1VKamhwUElJWlVMWTBWbVBpeEZMU1ZlWFdZeWdLT3dYcTZjUlJXQkJ4d2hsdEFRc0JER0JyU0tT?oc=5": {
       "last_attempt_at": "2026-12-25T19:20:22.584528+08:00",
@@ -35,12 +35,12 @@
       "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oYWVjbmNzSDR2MlJNUVJVYjBkNkJuUU5FV1BXZlVsdEwtcU16TFYzZ1ExRVJxUTJ1dnNMME1aRzFBbjEtNzhXMGJnQk8?oc=5": {
-      "last_attempt_at": "2026-12-23T15:41:42.573547+08:00",
-      "checked_at": "2026-12-23T15:41:46.217317+08:00",
+      "last_attempt_at": "2026-12-27T08:43:57.571839+08:00",
+      "checked_at": "2026-12-27T08:43:58.157632+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KbmZIbnFuSk45MjdzUG9zc1pmRy1ya0R2a1NkSVl6RG1pWDZWSGtNWHlkeXFPUUZhZ1RhdHZvREVzVzlwblEwV1VhNmwzdHBRUlV1aURKNkEzb25DYndiaA?oc=5": {
       "last_attempt_at": "2026-12-26T08:44:07.899639+08:00",
@@ -425,20 +425,36 @@
       "reason_code": "no_candidate",
       "status": "not_found",
       "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nSU9PMUF4SkppTDZVNXF5OG5vR1BPMU9Gb0RxM1BFTjhJZDZUWTlhMTk4X1M2V1l5dUJYekF1Vmh0X1hjQ2tnd2pwaGZaZHRvN3FGaTByMF9IdUI3UF9BZWZlQWcwQlpfMEJURw?oc=5": {
+      "last_attempt_at": "2026-12-27T08:43:51.271198+08:00",
+      "checked_at": "2026-12-27T08:43:53.435905+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzd3BJVTA2TGJvOFNySXUwbE5aUXZjaWtGUnZfQWctX21zZGxsNHFOV0ZVbnQ5WW5IV1l0Wkh6LThmRGt6aXpqRHRCSzI?oc=5": {
+      "last_attempt_at": "2026-12-27T08:43:53.435933+08:00",
+      "checked_at": "2026-12-27T08:43:57.571814+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
     }
   },
   "stats": {
     "deferred": 0,
-    "indexed": 142,
+    "indexed": 147,
     "existing_direct": 25,
-    "eligible": 53,
-    "unsupported": 64,
-    "attempted": 7,
+    "eligible": 55,
+    "unsupported": 67,
+    "attempted": 3,
     "new_verified": 0,
-    "not_found": 4,
+    "not_found": 3,
     "ambiguous": 0,
-    "unavailable": 3,
+    "unavailable": 0,
     "verified": 0,
-    "status": "partial"
+    "status": "completed"
   }
 }
