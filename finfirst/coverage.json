@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T13:43:51.799042+08:00",
+  "generated_at": "2026-12-27T18:57:30.189115+08:00",
   "records": {
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcnNTdFhqZlFZdmM1dW1uVnEyUDVQLVNIWVNCc1VKamhwUElJWlVMWTBWbVBpeEZMU1ZlWFdZeWdLT3dYcTZjUlJXQkJ4d2hsdEFRc0JER0JyU0tT?oc=5": {
       "last_attempt_at": "2026-12-25T19:20:22.584528+08:00",
@@ -227,12 +227,12 @@
       "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTTFpRcE1uaFJMdE1PUDdJbTZPWmMwRWd6WUplVmcyX09QN1YzanRtV1pncVo0SnBFTGdHVW1Xb19paUxJVWE1alVnZkc?oc=5": {
-      "last_attempt_at": "2026-12-24T10:38:06.128832+08:00",
-      "checked_at": "2026-12-24T10:38:11.787257+08:00",
+      "last_attempt_at": "2026-12-27T18:57:24.548513+08:00",
+      "checked_at": "2026-12-27T18:57:29.603025+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOem5xNkNLNTV1ZFVDRlV3S0RVNzM3V2lQY3NjN3VjUEkxS292SEF4RE16WGFuOEVqZlNLUVlNXzhvMnFEc0lVdmxqY2UzUzAtdmU5TGFZemhqTzBUbGh5c1ZiOXIyWHJEM2xYMEZoWDMzYUt1UUpEVzI5TkZZblhUWTZXZktreGlJSWRhNg?oc=5": {
       "last_attempt_at": "2026-12-26T18:50:05.904719+08:00",
@@ -243,12 +243,12 @@
       "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vdzV4SFl1c3NVeVNLa3RBanVIN1ByYllSTmdjc2xaOV9wRlBlR1hKSVFhUmFYeTdqQnE1c25OVFlWdUtYSHhJS1FEV0w?oc=5": {
-      "last_attempt_at": "2026-12-24T10:38:16.516945+08:00",
-      "checked_at": "2026-12-24T10:38:17.154975+08:00",
+      "last_attempt_at": "2026-12-27T18:57:29.603053+08:00",
+      "checked_at": "2026-12-27T18:57:30.189028+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CSHZsS25DSUdycWFZQi1wbmczWlk5OTlEc1VNTmdQYm50MHBBcEFLX2NENUlWU3JvRDdwMFNjeHVEYmQxdG51bmVTVXlJa2JwR0ZNUWFzUWpqNGplcG55bw?oc=5": {
       "last_attempt_at": "2026-12-26T18:50:19.845455+08:00",
@@ -445,16 +445,16 @@
   },
   "stats": {
     "deferred": 0,
-    "indexed": 149,
+    "indexed": 150,
     "existing_direct": 25,
     "eligible": 55,
-    "unsupported": 69,
-    "attempted": 3,
+    "unsupported": 70,
+    "attempted": 2,
     "new_verified": 0,
     "not_found": 2,
     "ambiguous": 0,
-    "unavailable": 1,
+    "unavailable": 0,
     "verified": 0,
-    "status": "partial"
+    "status": "completed"
   }
 }
