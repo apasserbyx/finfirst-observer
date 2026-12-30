@@ -4,12 +4,12 @@
   "kind": "primary",
   "cron": "0 4,10,23 * * *",
   "request_source": null,
-  "slot_beijing": "2026-12-29T18:00:00+08:00",
-  "scan_started_at": "2026-12-30T01:43:07.761768+08:00",
-  "data_ready_at": "2026-12-30T01:44:04+08:00",
+  "slot_beijing": "2026-12-30T07:00:00+08:00",
+  "scan_started_at": "2026-12-30T11:15:05.003518+08:00",
+  "data_ready_at": "2026-12-30T11:16:03+08:00",
   "status": "partial",
-  "sources_succeeded": 66,
-  "sources_attempted": 84,
-  "new_matches": 10,
-  "run_url": "https://github.com/apasserbyx/finfirst-observer/actions/runs/52577670336"
+  "sources_succeeded": 65,
+  "sources_attempted": 83,
+  "new_matches": 5,
+  "run_url": "https://github.com/apasserbyx/finfirst-observer/actions/runs/52669353066"
 }
