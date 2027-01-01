@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:56:12.437275+08:00",
+  "generated_at": "2027-01-01T11:31:46.009363+08:00",
   "records": {
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcnNTdFhqZlFZdmM1dW1uVnEyUDVQLVNIWVNCc1VKamhwUElJWlVMWTBWbVBpeEZMU1ZlWFdZeWdLT3dYcTZjUlJXQkJ4d2hsdEFRc0JER0JyU0tT?oc=5": {
       "last_attempt_at": "2026-12-30T01:43:36.945110+08:00",
@@ -323,12 +323,12 @@
       "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RUzJSQkJhaUhwM1pCQVdWTm1MMjVoVHZVVjBWX2Y0c1lFUWE0TzBPNmIyeFN0aUNoanFFOVJrV080THVpNW8zemp2TGM?oc=5": {
-      "last_attempt_at": "2026-12-24T15:09:35.957676+08:00",
-      "checked_at": "2026-12-24T15:09:36.426538+08:00",
+      "last_attempt_at": "2027-01-01T11:31:45.164387+08:00",
+      "checked_at": "2027-01-01T11:31:46.009256+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GSHZvTGowUV8xUHF3REllZldUYTljek5KMHJ4b244RTliLTJ3OC1UWDhXNFhqWG13UC1xR1VTSVBIY1llb3l2UG1Xa20?oc=5": {
       "last_attempt_at": "2026-12-24T19:11:07.795756+08:00",
@@ -483,36 +483,36 @@
       "consecutive_failures": 1
     },
     "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261229_1410922.html": {
-      "last_attempt_at": "2026-12-30T01:44:00.188573+08:00",
-      "checked_at": "2026-12-30T01:44:00.490597+08:00",
+      "last_attempt_at": "2027-01-01T11:31:35.084847+08:00",
+      "checked_at": "2027-01-01T11:31:35.653702+08:00",
       "attempt_status": "unavailable",
       "reason_code": "robots_unavailable",
       "status": "unavailable",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdDdGLWIwU1pCZndnRGtoaDZyYTBUN19vdDBKQkpnTElFZXVFXzNMUE9mS3JoOUFrektTUlhpRkkwLWlwNlUtZlZ1b0dmcE92bTF1XzY2Z0J3cUxQcjJhZ0FYMW9zVEZCelpqUkFia1VEaWNaVVdGcU1EVC1xbVVpX3dHWGdFa0hCSEZEbA?oc=5": {
-      "last_attempt_at": "2026-12-30T11:15:49.219615+08:00",
-      "checked_at": "2026-12-30T11:15:52.829076+08:00",
+      "last_attempt_at": "2027-01-01T11:31:35.653732+08:00",
+      "checked_at": "2027-01-01T11:31:40.067642+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zZXpUS2NOS1hmbDhIWG1QUGQ1NlBJZGUzS2pPUFA4OE9XRDQ5SkMySHg0OGUyVFhsZUF1Z1hidlBua1hjbGpRM29SODRTLUhXTDNrQzR4QjB2bFFuMXdsTmxwVjhDYlB6Wlh2bExXWHd5MVpPdDdmWHJQd0tKTWs?oc=5": {
-      "last_attempt_at": "2026-12-30T11:15:52.829097+08:00",
-      "checked_at": "2026-12-30T11:15:53.953901+08:00",
+      "last_attempt_at": "2027-01-01T11:31:40.067663+08:00",
+      "checked_at": "2027-01-01T11:31:41.516651+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261230_1410927.html": {
-      "last_attempt_at": "2026-12-30T11:15:57.799448+08:00",
-      "checked_at": "2026-12-30T11:15:58.239667+08:00",
+      "last_attempt_at": "2027-01-01T11:31:45.164032+08:00",
+      "checked_at": "2027-01-01T11:31:45.164376+08:00",
       "attempt_status": "unavailable",
       "reason_code": "robots_unavailable",
       "status": "unavailable",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GeG02YkgwYmw4WUNfRmdVUmRSS2d2NldISVRCZ1RhNG10UW04R3pwa3lzbDFFSHVycXA4MWNDa3JRY0U1emxOR190UkV5MmFmSlMwa3oyQ3hNOTBLYWJTNURRcldMRUNYSmNLXzZrRHBXUXJVdEFDWXpXYkZ6Qlk?oc=5": {
       "last_attempt_at": "2026-12-30T19:33:54.518078+08:00",
@@ -561,17 +561,25 @@
       "reason_code": "no_candidate",
       "status": "not_found",
       "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IWFhTOUZ2VDJWb2lVUUx4U2wzMTZLb3VHZHhFd04tdGFscGIxSGdvNE5ZZmhMUFRndzdmTDN6WkNYbFg5ck5KeFVJbTM?oc=5": {
+      "last_attempt_at": "2027-01-01T11:31:41.516669+08:00",
+      "checked_at": "2027-01-01T11:31:45.164012+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
     }
   },
   "stats": {
     "deferred": 0,
-    "indexed": 189,
+    "indexed": 191,
     "existing_direct": 32,
-    "eligible": 70,
-    "unsupported": 87,
-    "attempted": 7,
+    "eligible": 71,
+    "unsupported": 88,
+    "attempted": 6,
     "new_verified": 0,
-    "not_found": 5,
+    "not_found": 4,
     "ambiguous": 0,
     "unavailable": 2,
     "verified": 0,
