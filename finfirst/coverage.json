@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T11:31:46.009363+08:00",
+  "generated_at": "2027-01-01T20:11:10.496030+08:00",
   "records": {
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcnNTdFhqZlFZdmM1dW1uVnEyUDVQLVNIWVNCc1VKamhwUElJWlVMWTBWbVBpeEZMU1ZlWFdZeWdLT3dYcTZjUlJXQkJ4d2hsdEFRc0JER0JyU0tT?oc=5": {
       "last_attempt_at": "2026-12-30T01:43:36.945110+08:00",
@@ -331,12 +331,12 @@
       "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GSHZvTGowUV8xUHF3REllZldUYTljek5KMHJ4b244RTliLTJ3OC1UWDhXNFhqWG13UC1xR1VTSVBIY1llb3l2UG1Xa20?oc=5": {
-      "last_attempt_at": "2026-12-24T19:11:07.795756+08:00",
-      "checked_at": "2026-12-24T19:11:13.494703+08:00",
+      "last_attempt_at": "2027-01-01T20:11:09.935286+08:00",
+      "checked_at": "2027-01-01T20:11:10.495923+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82aVZVRjkxSXNKT3ZjNzNWODlOM0VYRktTUGVxSTZ1bW8zS2czMDg3REI3aks5TV8xSjRCeUxzT2tPYmI2T1l1QjVZbFo?oc=5": {
       "last_attempt_at": "2026-12-24T19:11:13.494731+08:00",
@@ -515,12 +515,12 @@
       "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GeG02YkgwYmw4WUNfRmdVUmRSS2d2NldISVRCZ1RhNG10UW04R3pwa3lzbDFFSHVycXA4MWNDa3JRY0U1emxOR190UkV5MmFmSlMwa3oyQ3hNOTBLYWJTNURRcldMRUNYSmNLXzZrRHBXUXJVdEFDWXpXYkZ6Qlk?oc=5": {
-      "last_attempt_at": "2026-12-30T19:33:54.518078+08:00",
-      "checked_at": "2026-12-30T19:33:55.614583+08:00",
+      "last_attempt_at": "2027-01-01T20:11:03.861195+08:00",
+      "checked_at": "2027-01-01T20:11:05.672447+08:00",
       "attempt_status": "not_found",
       "reason_code": "no_candidate",
       "status": "not_found",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IS1pxWFByLWoxeXFGcFJZT2RmTzlQMEFWOGlYVkItYnB5OUFhWElzcXhtVWJmX1haWlJYTlI4M0FoblFpM3M0UTMta0s?oc=5": {
       "last_attempt_at": "2026-12-30T19:33:55.614604+08:00",
@@ -531,12 +531,12 @@
       "consecutive_failures": 1
     },
     "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html": {
-      "last_attempt_at": "2026-12-30T19:33:59.075856+08:00",
-      "checked_at": "2026-12-30T19:33:59.383643+08:00",
+      "last_attempt_at": "2027-01-01T20:11:05.672474+08:00",
+      "checked_at": "2027-01-01T20:11:06.258442+08:00",
       "attempt_status": "unavailable",
       "reason_code": "robots_unavailable",
       "status": "unavailable",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBINzRoeEdQZ0NPQ1RHS2gwcHBzRDhzOFNwMmVxaGI3V0VVbWJIUWJYN2lLTHNldGh6SUZjWXBjRUpLT09uRFpXbTdLMmFYUQ?oc=5": {
       "last_attempt_at": "2026-12-31T11:25:32.350704+08:00",
@@ -569,20 +569,49 @@
       "reason_code": "no_candidate",
       "status": "not_found",
       "consecutive_failures": 1
+    },
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yWC1kelRVSDNzdktVMXRkeW1DRmhaOGQySXNsMUVrS3M4Uk10NjJtRXNYZURFQjl1aGRpbEJfRUV1X244SVozSE5R?oc=5": {
+      "last_attempt_at": "2027-01-01T20:10:56.583894+08:00",
+      "checked_at": "2027-01-01T20:11:03.861171+08:00",
+      "attempt_status": "verified",
+      "reason_code": null,
+      "source_url": "https://jx.ifeng.com/c/8zITFUJQQJz",
+      "source": "凤凰网江西",
+      "title": "全国首批纺织产业集聚区公布，江西3个上榜",
+      "publication_date": "2026-12-31",
+      "date_evidence": "发布者正文日期元数据",
+      "verified_final_url": "https://jx.ifeng.com/c/8zITFUJQQJz",
+      "article_type": "publisher_article",
+      "body_chars": 111,
+      "method": "publisher_index",
+      "evidence": "既有报道标明发布方；该发布者域文章路径、完整标题及发布日期一致；公开正文实质段落通过检查（不等于独立事实核验）",
+      "status": "verified",
+      "last_success_at": "2027-01-01T20:11:03.861171+08:00",
+      "last_read_at": "2027-01-01T20:11:03.861171+08:00",
+      "first_verified_at": "2027-01-01T20:11:03.861171+08:00",
+      "consecutive_failures": 0
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aa1RHUEsxNWllNXpwRFd3ZjltanJqX1FEVXU5QWdzU0xObmV4SDF3enVSQXpKaEdjV3B1YkJib0VYdzJmdm9pTDJHMTk?oc=5": {
+      "last_attempt_at": "2027-01-01T20:11:06.258466+08:00",
+      "checked_at": "2027-01-01T20:11:09.935263+08:00",
+      "attempt_status": "not_found",
+      "reason_code": "no_candidate",
+      "status": "not_found",
+      "consecutive_failures": 1
     }
   },
   "stats": {
     "deferred": 0,
-    "indexed": 191,
+    "indexed": 195,
     "existing_direct": 32,
-    "eligible": 71,
-    "unsupported": 88,
-    "attempted": 6,
-    "new_verified": 0,
-    "not_found": 4,
+    "eligible": 73,
+    "unsupported": 90,
+    "attempted": 5,
+    "new_verified": 1,
+    "not_found": 3,
     "ambiguous": 0,
-    "unavailable": 2,
-    "verified": 0,
+    "unavailable": 1,
+    "verified": 1,
     "status": "partial"
   }
 }
